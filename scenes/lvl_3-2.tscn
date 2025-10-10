@@ -29,6 +29,10 @@ script = ExtResource("2_geq4c")
 gumbo_theme = ExtResource("3_kglba")
 end_cutscene = "uid://b557e6jr05cpe"
 
+[node name="GravityModifier" parent="." index="0"]
+position = Vector2(0, 2000)
+gravity_space_override = 3
+
 [node name="Background" parent="BackgroundLayer" index="0"]
 texture = ExtResource("3_gthhr")
 
@@ -168,6 +172,7 @@ position = Vector2(9580, -3298)
 
 [node name="Goal" parent="." index="41" instance=ExtResource("7_tjc6e")]
 position = Vector2(20825, -5189)
+next_level_name = "4"
 
 [node name="Fire8" parent="." index="42" instance=ExtResource("3_geq4c")]
 position = Vector2(12299, -3497)

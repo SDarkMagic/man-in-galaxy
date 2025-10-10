@@ -1,4 +1,4 @@
-[gd_scene load_steps=21 format=3 uid="uid://ccwmal60k0qjv"]
+[gd_scene load_steps=22 format=3 uid="uid://ccwmal60k0qjv"]
 
 [ext_resource type="Script" uid="uid://bbbaajef64qae" path="res://scripts/menu_lvl_select.gd" id="1_bm7mt"]
 [ext_resource type="Texture2D" uid="uid://cp7qjgbd5oalp" path="res://UI/icons/btn_back_arrow.png" id="4_lhwpi"]
@@ -17,6 +17,7 @@
 [ext_resource type="Texture2D" uid="uid://b6jjpppc4cqnm" path="res://UI/icons/icon_lvl_3_disabled.png" id="13_xi1m8"]
 [ext_resource type="PackedScene" uid="uid://jfpwcyy0lt6n" path="res://scenes/lvl_3-1.tscn" id="15_57p4x"]
 [ext_resource type="Script" uid="uid://beqpbja8uvc2p" path="res://scripts/dashed_connector.gd" id="16_xi1m8"]
+[ext_resource type="PackedScene" uid="uid://b7kkdev866mx0" path="res://scenes/lvl_2-2.tscn" id="18_lhwpi"]
 
 [sub_resource type="Animation" id="Animation_la3c3"]
 length = 0.001
@@ -131,6 +132,23 @@ texture_hover = ExtResource("12_wexve")
 texture_disabled = ExtResource("13_xi1m8")
 level = ExtResource("15_57p4x")
 level_name = "3"
+
+[node name="btn_lvl_select_4" parent="." instance=ExtResource("4_wgxkc")]
+layout_mode = 0
+offset_left = 731.0
+offset_top = 47.0
+offset_right = 1172.0
+offset_bottom = 488.0
+focus_neighbor_right = NodePath("")
+focus_neighbor_bottom = NodePath("")
+focus_next = NodePath("")
+disabled = true
+texture_normal = ExtResource("10_wgxkc")
+texture_pressed = ExtResource("11_bm7mt")
+texture_hover = ExtResource("12_wexve")
+texture_disabled = ExtResource("13_xi1m8")
+level = ExtResource("18_lhwpi")
+level_name = "4"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 libraries = {
