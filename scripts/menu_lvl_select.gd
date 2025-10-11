@@ -8,6 +8,9 @@ func _ready() -> void:
 			continue
 		if self._has_unlocked_level(level_unlock_flag_template + node.level_name):
 			node.disabled = false
+			if node.is_hidden:
+				node.is_hidden = false
+				node.show()
 
 func _has_unlocked_level(level_name: String) -> bool:
 	if level_name not in SaveManager.save_data.keys():

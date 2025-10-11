@@ -149,6 +149,7 @@ texture_hover = ExtResource("12_wexve")
 texture_disabled = ExtResource("13_xi1m8")
 level = ExtResource("18_lhwpi")
 level_name = "4"
+is_hidden = true
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 libraries = {

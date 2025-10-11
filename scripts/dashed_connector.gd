@@ -17,6 +17,9 @@ func connect_planets() -> void:
 	var start_point : Vector2
 	var end_point : Vector2
 	while current_planet < planets.size() - 1:
+		if planets[current_planet + 1].is_hidden:
+			current_planet += 1
+			continue
 		start_point = calc_center(planets[current_planet])
 		end_point = calc_center(planets[current_planet + 1])
 		draw_dashed_line(to_local(start_point),

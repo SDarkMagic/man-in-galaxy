@@ -36,8 +36,6 @@ layout_mode = 1
 
 [node name="EnemyCodex" parent="." instance=ExtResource("5_ac1nt")]
 layout_mode = 1
-offset_left = 1920.0
-offset_right = 1920.0
 
 [node name="WindowSettings" parent="." instance=ExtResource("7_f3fmu")]
 layout_mode = 1
