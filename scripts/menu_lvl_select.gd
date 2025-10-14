@@ -20,6 +20,7 @@ func _process(delta: float) -> void:
 
 func slide_in() -> void:
 	$AnimationPlayer.play("slide_in")
+	$btn_lvl_select_1.grab_focus()
 	
 func slide_out() -> void:
 	$AnimationPlayer.play_backwards("slide_in")

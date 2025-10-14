@@ -30,6 +30,7 @@ func open_codex_for_enemy(enemy_name: String) -> void:
 
 func slide_in() -> void:
 	$AnimationPlayer.play("slide_in")
+	$MarginContainer/VBoxContainer/GridContainer.get_children()[0].grab_focus()
 	
 func slide_out() -> void:
 	$AnimationPlayer.play_backwards("slide_in")

@@ -5,9 +5,12 @@ extends Control
 func _ready() -> void:
 	if "window_mode" in SaveManager.save_data.keys():
 		$MarginContainer/VBoxContainer/OptionButton.selected = $MarginContainer/VBoxContainer/OptionButton.get_item_index(SaveManager.save_data["window_mode"])
+		
+	$MarginContainer/VBoxContainer/ControlsButton.grab_focus.call_deferred()
 
 func slide_in() -> void:
 	$AnimationPlayer.play("slide_in")
+	$MarginContainer/VBoxContainer/ControlsButton.grab_focus.call_deferred()
 
 func slide_out() -> void:
 	$AnimationPlayer.play_backwards("slide_in")
