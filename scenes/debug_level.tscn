@@ -1,4 +1,4 @@
-[gd_scene load_steps=22 format=4 uid="uid://oapbs8hbk3yx"]
+[gd_scene format=4 uid="uid://oapbs8hbk3yx"]
 
 [ext_resource type="PackedScene" uid="uid://ds000xgkjyli1" path="res://entities/player.tscn" id="1_ln2x5"]
 [ext_resource type="PackedScene" uid="uid://bcdp7635yyomn" path="res://entities/item_coin.tscn" id="2_6or15"]
@@ -23,89 +23,89 @@
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_8puai"]
 
-[node name="DebugLevel" type="Node2D"]
+[node name="DebugLevel" type="Node2D" unique_id=2052663465]
 
-[node name="Player" parent="." instance=ExtResource("1_ln2x5")]
+[node name="Player" parent="." unique_id=1213826536 instance=ExtResource("1_ln2x5")]
 position = Vector2(535, 256)
 
-[node name="coin" parent="." instance=ExtResource("2_6or15")]
+[node name="coin" parent="." unique_id=1989332451 instance=ExtResource("2_6or15")]
 position = Vector2(720, 216.57)
 
-[node name="overlay_main" parent="." instance=ExtResource("3_ow684")]
+[node name="overlay_main" parent="." unique_id=1102104535 instance=ExtResource("3_ow684")]
 
-[node name="UI" type="CanvasLayer" parent="."]
+[node name="UI" type="CanvasLayer" parent="." unique_id=167850254]
 
-[node name="coin_ui" parent="UI" instance=ExtResource("3_8d50e")]
+[node name="coin_ui" parent="UI" unique_id=2132891808 instance=ExtResource("3_8d50e")]
 visible = false
 
-[node name="health_ui" parent="UI" instance=ExtResource("4_iwus7")]
+[node name="health_ui" parent="UI" unique_id=109323540 instance=ExtResource("4_iwus7")]
 visible = false
 offset_left = 74.0
 offset_right = 114.0
 
-[node name="debug_ui" parent="UI" instance=ExtResource("5_swri5")]
+[node name="debug_ui" parent="UI" unique_id=1710329931 instance=ExtResource("5_swri5")]
 offset_left = 1025.0
 offset_top = 30.0
 offset_right = 1065.0
 offset_bottom = 70.0
 
-[node name="area_voidout" parent="." instance=ExtResource("5_ciaof")]
+[node name="area_voidout" parent="." unique_id=1561668954 instance=ExtResource("5_ciaof")]
 position = Vector2(-60, 1088)
 
-[node name="Background" type="CanvasLayer" parent="."]
+[node name="Background" type="CanvasLayer" parent="." unique_id=1133401262]
 layer = -2
 
-[node name="TextureRect" type="TextureRect" parent="Background"]
+[node name="TextureRect" type="TextureRect" parent="Background" unique_id=1099118354]
 offset_right = 1920.0
 offset_bottom = 1080.0
 texture = ExtResource("8_ow684")
 
-[node name="TileMapLayer" type="TileMapLayer" parent="."]
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=770790538]
 tile_map_data = PackedByteArray("AAAAAAEAAAABAAAAAAABAAEAAAACAAAAAAACAAEAAAACAAAAAAADAAEAAAACAAAAAAAEAAEAAAACAAAAAAAFAAEAAAACAAAAAAD+/wEAAAAEAAAAAAD+/wIAAAAAAAAAAAD+/wMAAAAAAAAAAAD+/wQAAAAAAAAAAAD+/wUAAAAAAAAAAAAAAAIAAAAAAAAAAAABAAIAAAAAAAAAAAACAAIAAAAAAAAAAAADAAIAAAAAAAAAAAAEAAIAAAAAAAAAAAAFAAIAAAAAAAAAAAAFAAMAAAAAAAAAAAAEAAMAAAAAAAAAAAADAAMAAAAAAAAAAAACAAMAAAAAAAAAAAABAAMAAAAAAAAAAAAAAAMAAAAAAAAAAAAGAAAAAAABAAEAAAAGAAEAAAABAAIAAAAHAAAAAAACAAAAAAAIAAAAAAACAAAAAAAJAAAAAAACAAEAAAAKAAEAAAACAAEAAAAKAAIAAAACAAIAAAAJAAEAAAACAAIAAAALAAIAAAACAAAAAAAMAAIAAAACAAAAAAANAAIAAAACAAAAAAAOAAIAAAACAAAAAAAPAAIAAAACAAAAAAAQAAIAAAADAAAAAAAQAAMAAAAAAAAAAAAPAAMAAAAAAAAAAAAOAAMAAAAAAAAAAAANAAMAAAAAAAAAAAAMAAMAAAAAAAAAAAALAAMAAAAAAAAAAAAKAAMAAAAAAAAAAAAJAAMAAAAAAAAAAAAGAAMAAAAAAAAAAAAHAAMAAAAAAAAAAAAIAAMAAAAAAAAAAAAJAAIAAAAAAAAAAAAIAAIAAAAAAAAAAAAHAAIAAAAAAAAAAAAGAAIAAAAAAAAAAAAHAAEAAAAAAAAAAAAIAAEAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAUAAAAAAAAAAAABAAUAAAAAAAAAAAACAAUAAAAAAAAAAAADAAUAAAAAAAAAAAAEAAUAAAAAAAAAAAAFAAUAAAAAAAAAAAAGAAUAAAAAAAAAAAAHAAUAAAAAAAAAAAAIAAUAAAAAAAAAAAAJAAUAAAAAAAAAAAAKAAUAAAAAAAAAAAAKAAQAAAAAAAAAAAALAAQAAAAAAAAAAAAMAAQAAAAAAAAAAAANAAQAAAAAAAAAAAAOAAQAAAAAAAAAAAAPAAQAAAAAAAAAAAAQAAQAAAAAAAAAAAAQAAUAAAAAAAAAAAAPAAUAAAAAAAAAAAAOAAUAAAAAAAAAAAANAAUAAAAAAAAAAAAMAAUAAAAAAAAAAAALAAUAAAAAAAAAAAAJAAQAAAAAAAAAAAAIAAQAAAAAAAAAAAAHAAQAAAAAAAAAAAAGAAQAAAAAAAAAAAAFAAQAAAAAAAAAAAAEAAQAAAAAAAAAAAADAAQAAAAAAAAAAAACAAQAAAAAAAAAAAABAAQAAAAAAAAAAAAMAAAAAAAFAAAAAAANAAAAAAAGAAAAAAAOAAAAAAAGAAAAAAAPAAAAAAAHAAAAAAASAAIAAAAFAAAAAAATAAIAAAAGAAAAAAAUAAIAAAAGAAAAAAAVAAIAAAAHAAAAAAAXAAIAAAABAAYAAAAYAAIAAAACAAYAAAAZAAIAAAACAAYAAAAaAAIAAAACAAYAAAAbAAIAAAACAAYAAAAcAAIAAAACAAYAAAAdAAIAAAACAAYAAAAeAAIAAAACAAYAAAAfAAIAAAADAAkAAAAXAAMAAAAAAAYAAAAXAAQAAAAAAAYAAAAXAAUAAAAAAAYAAAAXAAYAAAAAAAYAAAAXAAcAAAAAAAYAAAAYAAcAAAAAAAYAAAAZAAcAAAAAAAYAAAAaAAcAAAAAAAYAAAAbAAcAAAAAAAYAAAAcAAcAAAAAAAYAAAAdAAcAAAAAAAYAAAAdAAYAAAAAAAYAAAAeAAYAAAAAAAYAAAAeAAcAAAAAAAYAAAAfAAcAAAAAAAYAAAAfAAYAAAAAAAYAAAAfAAUAAAAAAAYAAAAfAAQAAAAAAAYAAAAfAAMAAAAAAAYAAAAeAAMAAAAAAAYAAAAdAAMAAAAAAAYAAAAcAAMAAAAAAAYAAAAbAAMAAAAAAAYAAAAaAAMAAAAAAAYAAAAZAAMAAAAAAAYAAAAYAAMAAAAAAAYAAAAYAAQAAAAAAAYAAAAYAAUAAAAAAAYAAAAYAAYAAAAAAAYAAAAZAAYAAAAAAAYAAAAaAAYAAAAAAAYAAAAbAAYAAAAAAAYAAAAcAAYAAAAAAAYAAAAcAAUAAAAAAAYAAAAdAAUAAAAAAAYAAAAdAAQAAAAAAAYAAAAcAAQAAAAAAAYAAAAbAAQAAAAAAAYAAAAaAAQAAAAAAAYAAAAZAAQAAAAAAAYAAAAZAAUAAAAAAAYAAAAaAAUAAAAAAAYAAAAbAAUAAAAAAAYAAAAeAAUAAAAAAAYAAAAeAAQAAAAAAAYAAAA=")
 tile_set = ExtResource("11_jomtx")
 
-[node name="platform_floating" parent="." instance=ExtResource("12_wnm7q")]
+[node name="platform_floating" parent="." unique_id=2065001119 instance=ExtResource("12_wnm7q")]
 position = Vector2(-251, 262)
 move_speed = 50.0
 top_travel_max = 500.0
 bottom_travel_max = 250.0
 
-[node name="enemy_katrina" parent="." instance=ExtResource("13_8puai")]
+[node name="enemy_katrina" parent="." unique_id=392713487 instance=ExtResource("13_8puai")]
 position = Vector2(5142, 437)
 
-[node name="Enemy_Phish" parent="." instance=ExtResource("11_wnm7q")]
+[node name="Enemy_Phish" parent="." unique_id=508947933 instance=ExtResource("11_wnm7q")]
 position = Vector2(-233, -98)
 right_travel_max = 300.0
 
-[node name="EnemyCyberclops" parent="." instance=ExtResource("12_8puai")]
+[node name="EnemyCyberclops" parent="." unique_id=1213886923 instance=ExtResource("12_8puai")]
 position = Vector2(3651, 486)
 
-[node name="Fire" parent="." instance=ExtResource("13_gv2x6")]
+[node name="Fire" parent="." unique_id=1658736032 instance=ExtResource("13_gv2x6")]
 position = Vector2(1237, 250)
 
-[node name="Area2D" type="Area2D" parent="."]
+[node name="Area2D" type="Area2D" parent="." unique_id=1064017195]
 gravity = 369.785
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=204215051]
 position = Vector2(0, 1207)
 rotation = 3.14159
 scale = Vector2(1, 1.2)
 shape = SubResource("WorldBoundaryShape2D_8puai")
 
-[node name="Bugger" parent="." instance=ExtResource("16_iyhq1")]
+[node name="Bugger" parent="." unique_id=1270701485 instance=ExtResource("16_iyhq1")]
 position = Vector2(3792, -6)
 
-[node name="Goal" parent="." instance=ExtResource("18_ud8sp")]
+[node name="Goal" parent="." unique_id=851626484 instance=ExtResource("18_ud8sp")]
 position = Vector2(6950, 306)
 target_scene = ExtResource("19_ow684")
 next_level_name = "test"
 
-[node name="Bottle" parent="." instance=ExtResource("22_qn78l")]
+[node name="Bottle" parent="." unique_id=526534790 instance=ExtResource("22_qn78l")]
 position = Vector2(910, 242)
 
-[node name="Chez" parent="." instance=ExtResource("8_puves")]
+[node name="Chez" parent="." unique_id=725202933 instance=ExtResource("8_puves")]
 position = Vector2(2036, -12)
 
-[node name="Start" parent="." instance=ExtResource("19_ud8sp")]
+[node name="Start" parent="." unique_id=684674064 instance=ExtResource("19_ud8sp")]
 position = Vector2(363, 242)
 current_level_name = "debug"

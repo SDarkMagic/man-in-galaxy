@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://duqk1rxhgm7hl"]
+[gd_scene format=3 uid="uid://duqk1rxhgm7hl"]
 
 [ext_resource type="Texture2D" uid="uid://dn8v45ywenn12" path="res://UI/icons/icon_lvl_1.png" id="1_i8btv"]
 [ext_resource type="Texture2D" uid="uid://c6nepj2oipvb6" path="res://UI/icons/icon_lvl_1_pressed.png" id="2_sjyo4"]
@@ -7,7 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://kda2d8nfknwe" path="res://UI/icons/icon_lvl_selected.png" id="5_ypxd0"]
 [ext_resource type="Script" uid="uid://d082gcuruu12x" path="res://scripts/btn_lvl_select.gd" id="6_sjyo4"]
 
-[node name="btn_lvl_select" type="TextureButton"]
+[node name="btn_lvl_select" type="TextureButton" unique_id=991194330]
 offset_right = 250.0
 offset_bottom = 250.0
 focus_neighbor_right = NodePath("../btn_lvl_2")

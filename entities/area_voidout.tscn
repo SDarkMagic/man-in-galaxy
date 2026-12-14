@@ -1,17 +1,17 @@
-[gd_scene load_steps=3 format=3 uid="uid://dsqkdqqv7tfur"]
+[gd_scene format=3 uid="uid://dsqkdqqv7tfur"]
 
 [ext_resource type="Script" uid="uid://e3oqhxu44v54" path="res://scripts/area_voidout.gd" id="1_mgsts"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_mgsts"]
 
-[node name="area_voidout" type="Node2D"]
+[node name="area_voidout" type="Node2D" unique_id=411107419]
 script = ExtResource("1_mgsts")
 
-[node name="Area2D" type="Area2D" parent="."]
+[node name="Area2D" type="Area2D" parent="." unique_id=1507134215]
 collision_layer = 8
 collision_mask = 3
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1372756884]
 shape = SubResource("WorldBoundaryShape2D_mgsts")
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

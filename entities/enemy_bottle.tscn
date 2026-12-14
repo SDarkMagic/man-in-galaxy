@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://h2j1kfsapun8"]
+[gd_scene format=3 uid="uid://h2j1kfsapun8"]
 
 [ext_resource type="Script" uid="uid://bgwxboje48e38" path="res://scripts/enemy_bottle.gd" id="1_c1f68"]
 [ext_resource type="Texture2D" uid="uid://cab56a1jqk4jr" path="res://sprites/Pissanator.png" id="2_lqq8d"]
@@ -150,7 +150,7 @@ _data = {
 radius = 65.2903
 height = 240.571
 
-[node name="Bottle" type="CharacterBody2D"]
+[node name="Bottle" type="CharacterBody2D" unique_id=1405660277]
 collision_layer = 2
 collision_mask = 35
 script = ExtResource("1_c1f68")
@@ -158,34 +158,32 @@ beam_scene = ExtResource("2_sqge6")
 enemy_name = "bottle"
 metadata/_custom_type_script = "uid://cfo03mojq1dw6"
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1435075613]
 position = Vector2(0, -127)
 scale = Vector2(0.25, 0.250507)
 texture = ExtResource("2_lqq8d")
 hframes = 2
 vframes = 2
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D"]
-libraries = {
-&"": SubResource("AnimationLibrary_0g2mh")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D" unique_id=1086586037]
+libraries/ = SubResource("AnimationLibrary_0g2mh")
 
-[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="."]
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=1642342329]
 position = Vector2(-3.49997, 2.99998)
 scale = Vector2(100.15, 99.9)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=754282903]
 position = Vector2(-10, -107.79)
 rotation = 0.457276
 scale = Vector2(0.999941, 1.00006)
 skew = -0.0032953
 shape = SubResource("CapsuleShape2D_87rfi")
 
-[node name="FireCooldown" type="Timer" parent="."]
+[node name="FireCooldown" type="Timer" parent="." unique_id=336788064]
 wait_time = 2.75
 one_shot = true
 
-[node name="FluidOutlet" type="Node2D" parent="."]
+[node name="FluidOutlet" type="Node2D" parent="." unique_id=119544592]
 position = Vector2(0, -88)
 
 [connection signal="screen_entered" from="VisibleOnScreenEnabler2D" to="." method="register_enemy_seen"]

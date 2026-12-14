@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3 uid="uid://bxs8f84elb8bt"]
+[gd_scene format=3 uid="uid://bxs8f84elb8bt"]
 
 [ext_resource type="Script" uid="uid://brgmry2p8eh3g" path="res://scripts/enemy_chez.gd" id="1_62rb6"]
 [ext_resource type="Texture2D" uid="uid://d2n27bq5jq0f1" path="res://sprites/ChonkenChez.png" id="2_3gns2"]
@@ -198,7 +198,7 @@ _data = {
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_62rb6"]
 size = Vector2(181, 111)
 
-[node name="Chez" type="CharacterBody2D"]
+[node name="Chez" type="CharacterBody2D" unique_id=1680256606]
 collision_layer = 2
 collision_mask = 33
 script = ExtResource("1_62rb6")
@@ -206,32 +206,30 @@ projectile_scene = ExtResource("2_pqynd")
 enemy_name = "chez"
 metadata/_custom_type_script = "uid://cfo03mojq1dw6"
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=399625797]
 position = Vector2(0, -65)
 scale = Vector2(0.245, 0.245)
 texture = ExtResource("2_3gns2")
 hframes = 2
 vframes = 2
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D"]
-libraries = {
-&"": SubResource("AnimationLibrary_dybgc")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D" unique_id=886234468]
+libraries/ = SubResource("AnimationLibrary_dybgc")
 
-[node name="Blood" parent="." instance=ExtResource("3_62rb6")]
+[node name="Blood" parent="." unique_id=645767091 instance=ExtResource("3_62rb6")]
 position = Vector2(0, -26)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1985496579]
 position = Vector2(9.5, -56.5)
 shape = SubResource("RectangleShape2D_62rb6")
 
-[node name="PizzaSpitter" type="Node2D" parent="."]
+[node name="PizzaSpitter" type="Node2D" parent="." unique_id=1043393504]
 position = Vector2(-72, -48)
 
-[node name="ProjectileCooldown" type="Timer" parent="."]
+[node name="ProjectileCooldown" type="Timer" parent="." unique_id=1687195920]
 one_shot = true
 
-[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="."]
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=1000836772]
 position = Vector2(-0.5, 0.500008)
 scale = Vector2(49.95, 24.95)
 

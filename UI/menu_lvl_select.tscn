@@ -1,4 +1,4 @@
-[gd_scene load_steps=21 format=3 uid="uid://ccwmal60k0qjv"]
+[gd_scene format=3 uid="uid://ccwmal60k0qjv"]
 
 [ext_resource type="Script" uid="uid://bbbaajef64qae" path="res://scripts/menu_lvl_select.gd" id="1_bm7mt"]
 [ext_resource type="Texture2D" uid="uid://cp7qjgbd5oalp" path="res://UI/icons/btn_back_arrow.png" id="4_lhwpi"]
@@ -17,6 +17,7 @@
 [ext_resource type="Texture2D" uid="uid://b6jjpppc4cqnm" path="res://UI/icons/icon_lvl_3_disabled.png" id="13_xi1m8"]
 [ext_resource type="PackedScene" uid="uid://jfpwcyy0lt6n" path="res://scenes/lvl_3-1.tscn" id="15_57p4x"]
 [ext_resource type="Script" uid="uid://beqpbja8uvc2p" path="res://scripts/dashed_connector.gd" id="16_xi1m8"]
+[ext_resource type="PackedScene" uid="uid://b7kkdev866mx0" path="res://scenes/lvl_2-2.tscn" id="18_lhwpi"]
 
 [sub_resource type="Animation" id="Animation_la3c3"]
 length = 0.001
@@ -55,7 +56,7 @@ _data = {
 &"slide_in": SubResource("Animation_lhwpi")
 }
 
-[node name="LevelSelect" type="Control"]
+[node name="LevelSelect" type="Control" unique_id=601178443]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -66,13 +67,13 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_bm7mt")
 
-[node name="connector" type="Node2D" parent="."]
+[node name="connector" type="Node2D" parent="." unique_id=773021470]
 script = ExtResource("16_xi1m8")
 connector_width = 4.0
 connector_dash_length = 35.0
 connector_dash_color = Color(0.901961, 0.866667, 0.223529, 1)
 
-[node name="BackButton" type="TextureButton" parent="."]
+[node name="BackButton" type="TextureButton" parent="." unique_id=1337128659]
 custom_minimum_size = Vector2(233, 131)
 layout_mode = 0
 offset_left = 64.0
@@ -85,7 +86,7 @@ texture_focused = ExtResource("6_1liyb")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="btn_lvl_select_1" parent="." instance=ExtResource("4_wgxkc")]
+[node name="btn_lvl_select_1" parent="." unique_id=1580579371 instance=ExtResource("4_wgxkc")]
 layout_mode = 0
 offset_left = 131.0
 offset_top = 167.0
@@ -98,7 +99,7 @@ focus_next = NodePath("")
 level = ExtResource("5_wexve")
 level_name = "1"
 
-[node name="btn_lvl_select_2" parent="." instance=ExtResource("4_wgxkc")]
+[node name="btn_lvl_select_2" parent="." unique_id=1576347961 instance=ExtResource("4_wgxkc")]
 layout_mode = 0
 offset_left = 751.0
 offset_top = 504.0
@@ -115,7 +116,7 @@ texture_disabled = ExtResource("9_tvo7t")
 level = ExtResource("10_xi1m8")
 level_name = "2"
 
-[node name="btn_lvl_select_3" parent="." instance=ExtResource("4_wgxkc")]
+[node name="btn_lvl_select_3" parent="." unique_id=1654046008 instance=ExtResource("4_wgxkc")]
 layout_mode = 0
 offset_left = 1362.0
 offset_top = 103.0
@@ -132,7 +133,23 @@ texture_disabled = ExtResource("13_xi1m8")
 level = ExtResource("15_57p4x")
 level_name = "3"
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_1liyb")
-}
+[node name="btn_lvl_select_4" parent="." unique_id=1274077972 instance=ExtResource("4_wgxkc")]
+layout_mode = 0
+offset_left = 731.0
+offset_top = 47.0
+offset_right = 1172.0
+offset_bottom = 488.0
+focus_neighbor_right = NodePath("")
+focus_neighbor_bottom = NodePath("")
+focus_next = NodePath("")
+disabled = true
+texture_normal = ExtResource("10_wgxkc")
+texture_pressed = ExtResource("11_bm7mt")
+texture_hover = ExtResource("12_wexve")
+texture_disabled = ExtResource("13_xi1m8")
+level = ExtResource("18_lhwpi")
+level_name = "4"
+is_hidden = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1023424795]
+libraries/ = SubResource("AnimationLibrary_1liyb")

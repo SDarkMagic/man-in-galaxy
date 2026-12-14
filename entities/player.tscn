@@ -1,4 +1,4 @@
-[gd_scene load_steps=31 format=3 uid="uid://ds000xgkjyli1"]
+[gd_scene format=3 uid="uid://ds000xgkjyli1"]
 
 [ext_resource type="Script" uid="uid://hibfp7ufrfac" path="res://scripts/player.gd" id="1_b0kkn"]
 [ext_resource type="Texture2D" uid="uid://tbt2xnfnn4nn" path="res://sprites/Lard.png" id="2_e4p34"]
@@ -721,7 +721,7 @@ _data = {
 [sub_resource type="CircleShape2D" id="CircleShape2D_ef06p"]
 radius = 51.0098
 
-[node name="Player" type="CharacterBody2D"]
+[node name="Player" type="CharacterBody2D" unique_id=152658822]
 collision_mask = 62
 script = ExtResource("1_b0kkn")
 SPEED = 650.0
@@ -730,7 +730,7 @@ jump_time_to_descent = 0.25
 _jump_height = 500.0
 sound_names = Array[String](["player_dead", "player_dead_helmet", "player_step_grass", "player_step_metal", "player_jump", "helmet_shatter", "helmet_hit"])
 
-[node name="Lard" type="Sprite2D" parent="."]
+[node name="Lard" type="Sprite2D" parent="." unique_id=876898067]
 z_index = 1
 position = Vector2(0, -75.07)
 scale = Vector2(0.15, 0.156)
@@ -738,37 +738,33 @@ texture = ExtResource("2_e4p34")
 hframes = 9
 vframes = 2
 
-[node name="PlayerAnimation" type="AnimationPlayer" parent="Lard"]
-libraries = {
-&"": SubResource("AnimationLibrary_qly61")
-}
+[node name="PlayerAnimation" type="AnimationPlayer" parent="Lard" unique_id=873229648]
+libraries/ = SubResource("AnimationLibrary_qly61")
 
-[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Lard"]
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Lard" unique_id=1511369918]
 
-[node name="Helmet" type="Sprite2D" parent="."]
+[node name="Helmet" type="Sprite2D" parent="." unique_id=1958740961]
 z_index = 1
 position = Vector2(-4, -109)
 scale = Vector2(0.065, 0.065)
 texture = ExtResource("3_e4p34")
 hframes = 9
 
-[node name="HelmetAnimation" type="AnimationPlayer" parent="Helmet"]
-libraries = {
-&"": SubResource("AnimationLibrary_cgp7q")
-}
+[node name="HelmetAnimation" type="AnimationPlayer" parent="Helmet" unique_id=1498429326]
+libraries/ = SubResource("AnimationLibrary_cgp7q")
 
-[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Helmet"]
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Helmet" unique_id=679680097]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1168721004]
 position = Vector2(-4, -66)
 shape = ExtResource("3_qly61")
 
-[node name="CollisionShape2D_crouch" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D_crouch" type="CollisionShape2D" parent="." unique_id=1966368262]
 position = Vector2(1.5, -15.5)
 shape = ExtResource("4_qsoyl")
 disabled = true
 
-[node name="Camera2D" type="Camera2D" parent="."]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1394080671]
 z_index = -1
 offset = Vector2(0, -350)
 drag_vertical_enabled = true
@@ -778,15 +774,15 @@ drag_right_margin = 1.0
 drag_bottom_margin = 0.0
 editor_draw_drag_margin = true
 
-[node name="Hitbox" type="Area2D" parent="."]
+[node name="Hitbox" type="Area2D" parent="." unique_id=319864622]
 collision_mask = 6
 monitoring = false
 
-[node name="HitboxShape" type="CollisionShape2D" parent="Hitbox"]
+[node name="HitboxShape" type="CollisionShape2D" parent="Hitbox" unique_id=70392781]
 position = Vector2(0, -67)
 shape = SubResource("CircleShape2D_ef06p")
 
-[node name="InvulnTimer" type="Timer" parent="."]
+[node name="InvulnTimer" type="Timer" parent="." unique_id=2092613731]
 wait_time = 0.4
 one_shot = true
 

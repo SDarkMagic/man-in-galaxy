@@ -1,9 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://dlu47fahckj4l"]
+[gd_scene format=3 uid="uid://dlu47fahckj4l"]
 
 [ext_resource type="Script" uid="uid://bjp20pckho73i" path="res://scripts/btn_enemy.gd" id="1_8ucfr"]
 [ext_resource type="Texture2D" uid="uid://v1w1ptot31g4" path="res://UI/icons/enemy_selected.png" id="2_vbhfy"]
 
-[node name="btn_enemy" type="Control"]
+[node name="btn_enemy" type="Control" unique_id=1660198489]
 custom_minimum_size = Vector2(256, 256)
 layout_mode = 3
 anchor_right = 0.111
@@ -14,13 +14,13 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_8ucfr")
 
-[node name="ReferenceRect" type="ReferenceRect" parent="."]
+[node name="ReferenceRect" type="ReferenceRect" parent="." unique_id=174222936]
 layout_mode = 0
 offset_right = 256.0
 offset_bottom = 256.0
 border_color = Color(1, 0.36, 0.36, 1)
 
-[node name="TextureButton" type="TextureButton" parent="."]
+[node name="TextureButton" type="TextureButton" parent="." unique_id=291185946]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0

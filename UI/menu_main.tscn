@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://c4hctngwv1g7t"]
+[gd_scene format=3 uid="uid://c4hctngwv1g7t"]
 
 [ext_resource type="Theme" uid="uid://bqe07dd6uhwpd" path="res://UI/theme_main.tres" id="1_bp7uk"]
 [ext_resource type="Script" uid="uid://ck3fx5ftr8c3g" path="res://scripts/menu_main.gd" id="1_drywy"]
@@ -43,7 +43,7 @@ _data = {
 &"slide_in": SubResource("Animation_7sfg8")
 }
 
-[node name="MainMenu" type="Control"]
+[node name="MainMenu" type="Control" unique_id=1114109253]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -52,7 +52,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_drywy")
 
-[node name="MarginContainer" type="MarginContainer" parent="."]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1208488446]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -64,17 +64,17 @@ theme_override_constants/margin_top = 24
 theme_override_constants/margin_right = 32
 theme_override_constants/margin_bottom = 24
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=2086784072]
 layout_mode = 2
 
-[node name="TextureRect2" type="TextureRect" parent="MarginContainer/VBoxContainer"]
+[node name="TextureRect2" type="TextureRect" parent="MarginContainer/VBoxContainer" unique_id=1340114809]
 custom_minimum_size = Vector2(0, 500)
 layout_mode = 2
 texture = ExtResource("2_0ouc6")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="PlayButton" type="Button" parent="MarginContainer/VBoxContainer"]
+[node name="PlayButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=331713233]
 custom_minimum_size = Vector2(512, 256)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -84,7 +84,7 @@ action_mode = 0
 text = "Play"
 icon_alignment = 1
 
-[node name="CodexButton" type="Button" parent="MarginContainer/VBoxContainer"]
+[node name="CodexButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1822782467]
 custom_minimum_size = Vector2(640, 256)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -94,7 +94,7 @@ action_mode = 0
 text = "Enemy Codex"
 icon_alignment = 1
 
-[node name="SettingsButton" type="TextureButton" parent="MarginContainer"]
+[node name="SettingsButton" type="TextureButton" parent="MarginContainer" unique_id=1067521889]
 custom_minimum_size = Vector2(256, 256)
 layout_mode = 2
 size_flags_horizontal = 8
@@ -106,7 +106,5 @@ texture_focused = ExtResource("5_juv7s")
 ignore_texture_size = true
 stretch_mode = 4
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_wevtc")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2058203082]
+libraries/ = SubResource("AnimationLibrary_wevtc")
