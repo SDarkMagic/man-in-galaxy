@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=3 uid="uid://0to7q4u7m4rp"]
+[gd_scene format=3 uid="uid://0to7q4u7m4rp"]
 
 [ext_resource type="PackedScene" uid="uid://dvut34ful2bml" path="res://UI/ui_audio_controls.tscn" id="1_gtoal"]
 [ext_resource type="Theme" uid="uid://bqe07dd6uhwpd" path="res://UI/theme_main.tres" id="1_hyse6"]
@@ -15,7 +15,7 @@ corner_radius_top_right = 5
 corner_radius_bottom_right = 5
 corner_radius_bottom_left = 5
 
-[node name="WindowVolumeControl" type="Control"]
+[node name="WindowVolumeControl" type="Control" unique_id=1753780943]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -23,7 +23,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="."]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1690834985]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -35,24 +35,24 @@ theme_override_constants/margin_top = 32
 theme_override_constants/margin_right = 64
 theme_override_constants/margin_bottom = 32
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1353197729]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="MarginContainer/VBoxContainer"]
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1588782091]
 layout_mode = 2
 theme = ExtResource("1_hyse6")
 theme_type_variation = &"HeaderLarge"
 text = "Volume Settings"
 horizontal_alignment = 1
 
-[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer"]
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=1026546304]
 custom_minimum_size = Vector2(720, 0)
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_constants/separation = 12
 theme_override_styles/separator = SubResource("StyleBoxFlat_hyse6")
 
-[node name="AudioControls" parent="MarginContainer/VBoxContainer" instance=ExtResource("1_gtoal")]
+[node name="AudioControls" parent="MarginContainer/VBoxContainer" unique_id=1619524773 instance=ExtResource("1_gtoal")]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4

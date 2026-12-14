@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://bcdp7635yyomn"]
+[gd_scene format=3 uid="uid://bcdp7635yyomn"]
 
 [ext_resource type="Script" uid="uid://bqpnort7k6hd7" path="res://scripts/coin.gd" id="1_a182a"]
 [ext_resource type="Texture2D" uid="uid://bnccltx4f1tej" path="res://sprites/coin.png" id="2_a182a"]
@@ -65,24 +65,22 @@ _data = {
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cw8rb"]
 size = Vector2(63, 64)
 
-[node name="coin" type="Node2D"]
+[node name="coin" type="Node2D" unique_id=1450938490]
 script = ExtResource("1_a182a")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=765726648]
 material = SubResource("ShaderMaterial_a182a")
 scale = Vector2(0.0629845, 0.0637581)
 texture = ExtResource("2_a182a")
 hframes = 7
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D"]
-libraries = {
-&"": SubResource("AnimationLibrary_rte4k")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D" unique_id=584483487]
+libraries/ = SubResource("AnimationLibrary_rte4k")
 
-[node name="Area2D" type="Area2D" parent="."]
+[node name="Area2D" type="Area2D" parent="." unique_id=2106759825]
 collision_layer = 16
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1614615855]
 visible = false
 position = Vector2(-0.5, 0)
 shape = SubResource("RectangleShape2D_cw8rb")

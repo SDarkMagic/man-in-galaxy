@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://vrxhbqy7hs62"]
+[gd_scene format=3 uid="uid://vrxhbqy7hs62"]
 
 [ext_resource type="Script" uid="uid://xmfmwijotimq" path="res://scripts/enemy_petunia.gd" id="1_axsfg"]
 [ext_resource type="Texture2D" uid="uid://cg1m5e0o1mpr1" path="res://sprites/ProfPetunia.png" id="2_4ykju"]
@@ -64,7 +64,7 @@ _data = {
 &"dead": SubResource("Animation_ba1vn")
 }
 
-[node name="EnemyPetunia" type="CharacterBody2D"]
+[node name="EnemyPetunia" type="CharacterBody2D" unique_id=1993851982]
 collision_layer = 2
 collision_mask = 33
 script = ExtResource("1_axsfg")
@@ -73,26 +73,24 @@ width = 150.0
 enemy_name = "petunia"
 metadata/_custom_type_script = "uid://cfo03mojq1dw6"
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=577460259]
 position = Vector2(0, -100)
 scale = Vector2(0.199784, 0.199784)
 texture = ExtResource("2_4ykju")
 hframes = 2
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D"]
-libraries = {
-&"": SubResource("AnimationLibrary_hav2l")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D" unique_id=2112450313]
+libraries/ = SubResource("AnimationLibrary_hav2l")
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1440779542]
 position = Vector2(-12, -87)
 scale = Vector2(5.36503, 6.69344)
 polygon = PackedVector2Array(-10.8107, -12.8484, -6.71012, -15.0894, 0.931961, -15.5376, 8.20126, -15.0894, 14.3522, -10.9062, 15.8433, -2.988, 15.8433, -0.2988, 9.69239, 6.42421, 12.3019, 8.81461, 13.2338, 9.26281, 12.4883, 10.6074, 8.76043, 12.2508, 5.40537, 12.699, 3.16867, 12.8484, -2.4231, 12.8484, -4.6598, 12.8484, -6.52373, 10.3086, -13.793, 8.51581, -15.2842, 3.735, -15.4706, 1.6434, -13.4202, -0.2988, -12.1155, -1.3446, -13.6066, -2.3904, -13.6066, -4.7808)
 
-[node name="Blood" parent="." instance=ExtResource("3_4ykju")]
+[node name="Blood" parent="." unique_id=36834993 instance=ExtResource("3_4ykju")]
 position = Vector2(-7, -53)
 
-[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=627409259]
 position = Vector2(-3.00001, -106.5)
 scale = Vector2(10.5, 11.65)
 

@@ -1,4 +1,4 @@
-[gd_resource type="TileSet" load_steps=3 format=3 uid="uid://dgiblynq45t43"]
+[gd_resource type="TileSet" format=3 uid="uid://dgiblynq45t43"]
 
 [ext_resource type="Texture2D" uid="uid://d3faoy45epmr" path="res://sprites/TerrainTilesheet.png" id="1_tbum2"]
 

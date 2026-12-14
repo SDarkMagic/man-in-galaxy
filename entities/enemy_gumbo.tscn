@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://c6i2rd76wr75s"]
+[gd_scene format=3 uid="uid://c6i2rd76wr75s"]
 
 [ext_resource type="Texture2D" uid="uid://co46lpdq0lheb" path="res://sprites/Gumbo.png" id="2_y22q6"]
 [ext_resource type="PackedScene" uid="uid://dk04ni7vxe63g" path="res://ptcl/explosion_animation.tscn" id="3_joui3"]
@@ -91,45 +91,43 @@ _data = {
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_i2jhw"]
 size = Vector2(531, 971)
 
-[node name="Enemy_Gumbo" type="CharacterBody2D"]
+[node name="Enemy_Gumbo" type="CharacterBody2D" unique_id=350315376]
 collision_layer = 2
 collision_mask = 33
 script = ExtResource("3_y22q6")
 enemy_name = "gumbo"
 metadata/_custom_type_script = "uid://cfo03mojq1dw6"
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1652121661]
 position = Vector2(101, -497)
 scale = Vector2(1.0035, 1.0035)
 texture = ExtResource("2_y22q6")
 hframes = 2
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D"]
-libraries = {
-&"": SubResource("AnimationLibrary_joui3")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D" unique_id=1240356168]
+libraries/ = SubResource("AnimationLibrary_joui3")
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1153666676]
 polygon = PackedVector2Array(-153, -757, -44, -885, 49, -944, 234, -936, 283, -905, 250, -839, 264, -720, 424, -724, 381, -622, 503, -572, 402, -515, 510, -416, 445, -375, 494, -215, 509, -121, 477, -77, 392, -80, 380, -15, 225, -12, 116, -14, -101, -10, -75, -55, 18, -57, 20, -170, 63, -188, -13, -496, -13, -591, 31, -637, -76, -615, -122, -644, -144, -648)
 
-[node name="Area2D" type="Area2D" parent="."]
+[node name="Area2D" type="Area2D" parent="." unique_id=1614288279]
 monitorable = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=888003750]
 position = Vector2(246.5, -475.5)
 shape = SubResource("RectangleShape2D_i2jhw")
 
-[node name="FireOutlet" type="Marker2D" parent="."]
+[node name="FireOutlet" type="Marker2D" parent="." unique_id=1373835748]
 position = Vector2(-97, -685)
 
-[node name="ProjectileCooldown" type="Timer" parent="."]
+[node name="ProjectileCooldown" type="Timer" parent="." unique_id=1222912757]
 one_shot = true
 
-[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="."]
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=844266858]
 position = Vector2(14, -429)
 scale = Vector2(51.6, 55.2)
 
-[node name="Explosion" parent="." instance=ExtResource("3_joui3")]
+[node name="Explosion" parent="." unique_id=260747359 instance=ExtResource("3_joui3")]
 position = Vector2(168, -267.5)
 scale = Vector2(2.744, 2.308)
 

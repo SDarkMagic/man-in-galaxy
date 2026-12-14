@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://crtofrupj3d8x"]
+[gd_scene format=3 uid="uid://crtofrupj3d8x"]
 
 [ext_resource type="Script" uid="uid://brogmjvclu3g" path="res://scripts/enemy_budge.gd" id="1_0eqwd"]
 [ext_resource type="Texture2D" uid="uid://cc3r3rgt5qr44" path="res://sprites/Budge.png" id="2_0pc2q"]
@@ -81,29 +81,27 @@ _data = {
 &"default": SubResource("Animation_7r742")
 }
 
-[node name="enemy_budge" type="CharacterBody2D"]
+[node name="enemy_budge" type="CharacterBody2D" unique_id=1490602656]
 collision_layer = 2
 collision_mask = 41
 script = ExtResource("1_0eqwd")
 width = 100.0
 enemy_name = "budge"
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1061954989]
 position = Vector2(0, -33)
 scale = Vector2(0.1, 0.1)
 texture = ExtResource("2_0pc2q")
 hframes = 2
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D"]
-libraries = {
-&"": SubResource("AnimationLibrary_fsx8l")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D" unique_id=2038842428]
+libraries/ = SubResource("AnimationLibrary_fsx8l")
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=397322356]
 position = Vector2(1, -27)
 polygon = PackedVector2Array(-41, 23.5, 11, -42, 34, 27.5, 28, 41, -43, 38)
 
-[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="."]
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=1494244162]
 rect = Rect2(-150, -150, 300, 300)
 
 [connection signal="screen_entered" from="VisibleOnScreenEnabler2D" to="." method="register_enemy_seen"]

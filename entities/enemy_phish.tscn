@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://byawg2rmhsql2"]
+[gd_scene format=3 uid="uid://byawg2rmhsql2"]
 
 [ext_resource type="Script" uid="uid://b0mo5wggg6a22" path="res://scripts/enemy_phish.gd" id="1_0qyeb"]
 [ext_resource type="Texture2D" uid="uid://c5vitxkhhe7or" path="res://sprites/Phish.png" id="2_0qyeb"]
@@ -171,7 +171,7 @@ _data = {
 radius = 31.6563
 height = 238.896
 
-[node name="Enemy_Phish" type="CharacterBody2D"]
+[node name="Enemy_Phish" type="CharacterBody2D" unique_id=2092414832]
 scale = Vector2(0.6, 0.6)
 collision_layer = 2
 collision_mask = 41
@@ -179,24 +179,22 @@ script = ExtResource("1_0qyeb")
 enemy_name = "phish"
 metadata/_custom_type_script = "uid://cfo03mojq1dw6"
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=299689578]
 position = Vector2(0, -139)
 scale = Vector2(0.2945, 0.2945)
 texture = ExtResource("2_0qyeb")
 hframes = 2
 vframes = 2
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D"]
-libraries = {
-&"": SubResource("AnimationLibrary_7vdkj")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D" unique_id=675861257]
+libraries/ = SubResource("AnimationLibrary_7vdkj")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=684225969]
 position = Vector2(8.99999, -143)
 rotation = -0.945968
 shape = SubResource("CapsuleShape2D_dd0yv")
 
-[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=26152199]
 position = Vector2(16.6667, -134.167)
 scale = Vector2(14.8333, 14.4167)
 

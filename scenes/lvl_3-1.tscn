@@ -1,4 +1,4 @@
-[gd_scene load_steps=14 format=4 uid="uid://jfpwcyy0lt6n"]
+[gd_scene format=4 uid="uid://jfpwcyy0lt6n"]
 
 [ext_resource type="PackedScene" uid="uid://bbd8wtvdyoe32" path="res://scenes/level_template.tscn" id="1_ovhum"]
 [ext_resource type="Script" uid="uid://bm6l4jd0cmdmm" path="res://scripts/lvl_3.gd" id="2_5ioe4"]
@@ -16,121 +16,121 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rk4f8"]
 size = Vector2(249, 303)
 
-[node name="World 3-1 Evil Area" instance=ExtResource("1_ovhum")]
+[node name="World 3-1 Evil Area" unique_id=910381880 instance=ExtResource("1_ovhum")]
 script = ExtResource("2_5ioe4")
 
-[node name="GravityModifier" parent="." index="0"]
+[node name="GravityModifier" parent="." index="0" unique_id=912327052]
 position = Vector2(0, 781)
 
-[node name="Background" parent="BackgroundLayer" index="0"]
+[node name="Background" parent="BackgroundLayer" parent_id_path=PackedInt32Array(1435514935) index="0" unique_id=430007028]
 texture = ExtResource("3_i8lv2")
 
-[node name="TileMapLayer" parent="." index="2"]
+[node name="TileMapLayer" parent="." index="2" unique_id=1035822928]
 tile_map_data = PackedByteArray("AAAAAAIAAAABAAYAAAABAAIAAAACAAYAAAADAAIAAAACAAkAAAAEAAIAAAACAAYAAAAFAAIAAAADAAYAAAADAAMAAAAAAAkAAAACAAMAAAAAAAYAAAABAAMAAAAAAAYAAAAAAAMAAAAAAAYAAAAEAAMAAAAAAAYAAAAFAAMAAAAAAAYAAAACAAIAAAACAAYAAAAIAAIAAAAIAAYAAAAKAAIAAAAIAAYAAAAJAAEAAAAIAAYAAAALAAIAAAABAAcAAAAMAAEAAAABAAcAAAANAAAAAAABAAcAAAAOAAAAAAACAAYAAAAPAAAAAAACAAkAAAAQAAAAAAACAAYAAAARAAAAAAADAAYAAAAMAAIAAAABAAgAAAANAAEAAAABAAgAAAANAAIAAAAAAAYAAAAOAAIAAAAAAAYAAAAPAAIAAAAAAAkAAAAQAAIAAAAAAAYAAAARAAIAAAAAAAYAAAARAAEAAAAAAAYAAAAQAAEAAAAAAAYAAAAPAAEAAAAAAAkAAAAOAAEAAAAAAAYAAAATAAEAAAABAAYAAAAUAAEAAAACAAAAAAAVAAEAAAACAAAAAAAWAAEAAAACAAAAAAAXAAEAAAACAAAAAAAYAAEAAAADAAYAAAAUAAIAAAAAAAAAAAAVAAIAAAAAAAAAAAAWAAIAAAAAAAAAAAAXAAIAAAAAAAAAAAATAAIAAAAAAAYAAAATAAMAAAAAAAYAAAAUAAMAAAAAAAYAAAAVAAMAAAAAAAYAAAAWAAMAAAAAAAYAAAAXAAMAAAAAAAYAAAAYAAMAAAAAAAYAAAAYAAIAAAAAAAYAAAARAAMAAAAAAAYAAAAQAAMAAAAAAAYAAAAPAAMAAAAAAAYAAAAOAAMAAAAAAAYAAAANAAMAAAAAAAYAAAAMAAMAAAAAAAYAAAALAAMAAAAAAAYAAAAVAAAAAAAFAAAAAAAWAAAAAAAHAAAAAAAcAAIAAAABAAcAAAAdAAEAAAABAAcAAAAeAAAAAAABAAcAAAAfAP//AAABAAcAAAAgAP7/AAABAAcAAAAdAAIAAAABAAgAAAAeAAEAAAABAAgAAAAfAAAAAAABAAgAAAAgAP//AAABAAgAAAAiAP7/AAACAAcAAAAjAP//AAACAAcAAAAkAAAAAAACAAcAAAAlAAEAAAACAAcAAAAmAAIAAAACAAcAAAAiAP//AAACAAgAAAAjAAAAAAACAAgAAAAkAAEAAAACAAgAAAAlAAIAAAACAAgAAAAgAAAAAAAAAAYAAAAgAAEAAAAAAAYAAAAgAAIAAAAAAAYAAAAfAAIAAAAAAAYAAAAeAAIAAAAAAAYAAAAfAAEAAAAAAAYAAAAiAAAAAAAAAAYAAAAiAAEAAAAAAAYAAAAiAAIAAAAAAAYAAAAjAAIAAAAAAAYAAAAkAAIAAAAAAAYAAAAjAAEAAAAAAAYAAAAgAAMAAAAAAAYAAAAgAAQAAAAAAAYAAAAgAAUAAAAAAAYAAAAgAAYAAAAAAAYAAAAfAAYAAAAAAAYAAAAeAAYAAAAAAAYAAAAdAAYAAAAAAAYAAAAcAAYAAAAAAAYAAAAcAAUAAAAAAAYAAAAcAAQAAAAAAAYAAAAcAAMAAAAAAAYAAAAdAAMAAAAAAAYAAAAeAAMAAAAAAAYAAAAfAAMAAAAAAAYAAAAfAAQAAAAAAAYAAAAfAAUAAAAAAAYAAAAeAAUAAAAAAAYAAAAdAAUAAAAAAAYAAAAdAAQAAAAAAAYAAAAeAAQAAAAAAAYAAAAiAAMAAAAAAAYAAAAiAAQAAAAAAAYAAAAiAAUAAAAAAAYAAAAiAAYAAAAAAAYAAAAjAAYAAAAAAAYAAAAkAAYAAAAAAAYAAAAlAAYAAAAAAAYAAAAmAAYAAAAAAAYAAAAmAAUAAAAAAAYAAAAmAAQAAAAAAAYAAAAmAAMAAAAAAAYAAAAlAAMAAAAAAAYAAAAkAAMAAAAAAAYAAAAjAAMAAAAAAAYAAAAjAAQAAAAAAAYAAAAjAAUAAAAAAAYAAAAkAAUAAAAAAAYAAAAlAAUAAAAAAAYAAAAlAAQAAAAAAAYAAAAkAAQAAAAAAAYAAAAYAAQAAAAAAAYAAAAYAAUAAAAAAAYAAAAYAAYAAAAAAAYAAAAXAAYAAAAAAAYAAAAWAAYAAAAAAAYAAAAVAAYAAAAAAAYAAAAUAAYAAAAAAAYAAAATAAYAAAAAAAYAAAATAAUAAAAAAAYAAAATAAQAAAAAAAYAAAAUAAQAAAAAAAYAAAAVAAQAAAAAAAYAAAAWAAQAAAAAAAYAAAAXAAQAAAAAAAYAAAAXAAUAAAAAAAYAAAAWAAUAAAAAAAYAAAAVAAUAAAAAAAYAAAAUAAUAAAAAAAYAAAARAAQAAAAAAAYAAAARAAUAAAAAAAYAAAARAAYAAAAAAAYAAAAQAAYAAAAAAAYAAAAPAAYAAAAAAAYAAAAOAAYAAAAAAAYAAAANAAYAAAAAAAYAAAAMAAYAAAAAAAYAAAALAAYAAAAAAAYAAAALAAUAAAAAAAYAAAALAAQAAAAAAAYAAAAMAAQAAAAAAAYAAAANAAQAAAAAAAYAAAAOAAQAAAAAAAYAAAAPAAQAAAAAAAYAAAAQAAQAAAAAAAYAAAAQAAUAAAAAAAYAAAAPAAUAAAAAAAYAAAAOAAUAAAAAAAYAAAANAAUAAAAAAAYAAAAMAAUAAAAAAAYAAAAAAAQAAAAAAAYAAAAAAAUAAAAAAAYAAAAAAAYAAAAAAAYAAAABAAYAAAAAAAYAAAACAAYAAAAAAAYAAAADAAYAAAAAAAYAAAAEAAYAAAAAAAYAAAAFAAYAAAAAAAYAAAAFAAUAAAAAAAYAAAAFAAQAAAAAAAYAAAAEAAQAAAAAAAYAAAADAAQAAAAAAAYAAAACAAQAAAAAAAYAAAABAAQAAAAAAAYAAAABAAUAAAAAAAYAAAACAAUAAAAAAAYAAAADAAUAAAAAAAYAAAAEAAUAAAAAAAYAAAAYAAAAAAAEAAEAAAA=")
 
-[node name="Player" parent="." index="4"]
+[node name="Player" parent="." index="4" unique_id=2123916662]
 position = Vector2(266, 488)
 
-[node name="BackgroundMusic" parent="." index="5"]
+[node name="BackgroundMusic" parent="." index="5" unique_id=466752128]
 stream = ExtResource("4_ac5eh")
 
-[node name="EnemyCyberclops" parent="." index="6" instance=ExtResource("2_dwj0o")]
+[node name="EnemyCyberclops" parent="." index="6" unique_id=2051371136 instance=ExtResource("2_dwj0o")]
 position = Vector2(1247, 504)
 
-[node name="coin" parent="." index="7" instance=ExtResource("3_5ioe4")]
+[node name="coin" parent="." index="7" unique_id=1478552759 instance=ExtResource("3_5ioe4")]
 position = Vector2(2134, 462)
 
-[node name="coin2" parent="." index="8" instance=ExtResource("3_5ioe4")]
+[node name="coin2" parent="." index="8" unique_id=1020642821 instance=ExtResource("3_5ioe4")]
 position = Vector2(2392, 188)
 
-[node name="coin3" parent="." index="9" instance=ExtResource("3_5ioe4")]
+[node name="coin3" parent="." index="9" unique_id=153677614 instance=ExtResource("3_5ioe4")]
 position = Vector2(2632, 450)
 
-[node name="EnemyGumber" parent="." index="10" instance=ExtResource("4_kxw2i")]
+[node name="EnemyGumber" parent="." index="10" unique_id=1110663445 instance=ExtResource("4_kxw2i")]
 position = Vector2(718, 504)
 
-[node name="Fire" parent="." index="11" instance=ExtResource("5_xny6e")]
+[node name="Fire" parent="." index="11" unique_id=71084657 instance=ExtResource("5_xny6e")]
 position = Vector2(3680, 10)
 
-[node name="Fire2" parent="." index="12" instance=ExtResource("5_xny6e")]
+[node name="Fire2" parent="." index="12" unique_id=648922484 instance=ExtResource("5_xny6e")]
 position = Vector2(4250, 15)
 
-[node name="platform_floating" parent="." index="13" instance=ExtResource("6_m82ob")]
+[node name="platform_floating" parent="." index="13" unique_id=266156356 instance=ExtResource("6_m82ob")]
 position = Vector2(1626, 541)
 move_speed = 150.0
 top_travel_max = 200.0
 bottom_travel_max = 200.0
 
-[node name="platform_floating2" parent="." index="14" instance=ExtResource("6_m82ob")]
+[node name="platform_floating2" parent="." index="14" unique_id=1395906908 instance=ExtResource("6_m82ob")]
 position = Vector2(4684, -30)
 move_speed = 100.0
 left_travel_max = 200.0
 right_travel_max = 200.0
 
-[node name="enemy_budge" parent="." index="15" instance=ExtResource("7_yh6xt")]
+[node name="enemy_budge" parent="." index="15" unique_id=933327631 instance=ExtResource("7_yh6xt")]
 position = Vector2(5522, -12)
 
-[node name="enemy_budge2" parent="." index="16" instance=ExtResource("7_yh6xt")]
+[node name="enemy_budge2" parent="." index="16" unique_id=1370155871 instance=ExtResource("7_yh6xt")]
 position = Vector2(5775, 231)
 
-[node name="coin4" parent="." index="17" instance=ExtResource("3_5ioe4")]
+[node name="coin4" parent="." index="17" unique_id=986684152 instance=ExtResource("3_5ioe4")]
 position = Vector2(4805, -104)
 
-[node name="coin5" parent="." index="18" instance=ExtResource("3_5ioe4")]
+[node name="coin5" parent="." index="18" unique_id=639797366 instance=ExtResource("3_5ioe4")]
 position = Vector2(3873, -283)
 
-[node name="coin6" parent="." index="19" instance=ExtResource("3_5ioe4")]
+[node name="coin6" parent="." index="19" unique_id=597687543 instance=ExtResource("3_5ioe4")]
 position = Vector2(3942, -408)
 
-[node name="coin7" parent="." index="20" instance=ExtResource("3_5ioe4")]
+[node name="coin7" parent="." index="20" unique_id=1360381453 instance=ExtResource("3_5ioe4")]
 position = Vector2(4075, -283)
 
-[node name="platform_floating3" parent="." index="21" instance=ExtResource("6_m82ob")]
+[node name="platform_floating3" parent="." index="21" unique_id=2019923745 instance=ExtResource("6_m82ob")]
 position = Vector2(6529, 239)
 move_speed = 200.0
 left_travel_max = 200.0
 right_travel_max = 200.0
 
-[node name="area_voidout" parent="." index="22" instance=ExtResource("8_mmpur")]
+[node name="area_voidout" parent="." index="22" unique_id=1968969029 instance=ExtResource("8_mmpur")]
 position = Vector2(-473, 1545)
 
-[node name="Start" parent="." index="23" instance=ExtResource("9_5aeh5")]
+[node name="Start" parent="." index="23" unique_id=1765449933 instance=ExtResource("9_5aeh5")]
 position = Vector2(252, 487.13)
 open_cutscene = "res://video/World_2_to_World_3_Cutscene.ogv"
 current_level_name = "lvl_3_1"
 
-[node name="to_lvl_3-2" type="Area2D" parent="." index="24"]
+[node name="to_lvl_3-2" type="Area2D" parent="." index="24" unique_id=1119621538]
 monitorable = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="to_lvl_3-2" index="0"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="to_lvl_3-2" index="0" unique_id=262604378]
 position = Vector2(8374.5, 1040.5)
 shape = SubResource("RectangleShape2D_rk4f8")
 
-[node name="coin8" parent="." index="25" instance=ExtResource("3_5ioe4")]
+[node name="coin8" parent="." index="25" unique_id=1163835268 instance=ExtResource("3_5ioe4")]
 position = Vector2(8379, -431)
 
-[node name="coin9" parent="." index="26" instance=ExtResource("3_5ioe4")]
+[node name="coin9" parent="." index="26" unique_id=325710737 instance=ExtResource("3_5ioe4")]
 position = Vector2(8381, -298)
 
-[node name="coin10" parent="." index="27" instance=ExtResource("3_5ioe4")]
+[node name="coin10" parent="." index="27" unique_id=1042564210 instance=ExtResource("3_5ioe4")]
 position = Vector2(8372, -158)
 
-[node name="coin11" parent="." index="28" instance=ExtResource("3_5ioe4")]
+[node name="coin11" parent="." index="28" unique_id=165636623 instance=ExtResource("3_5ioe4")]
 position = Vector2(8372, -8)
 
-[node name="coin12" parent="." index="29" instance=ExtResource("3_5ioe4")]
+[node name="coin12" parent="." index="29" unique_id=1419525893 instance=ExtResource("3_5ioe4")]
 position = Vector2(8379, 130)
 
-[node name="coin13" parent="." index="30" instance=ExtResource("3_5ioe4")]
+[node name="coin13" parent="." index="30" unique_id=1913839789 instance=ExtResource("3_5ioe4")]
 position = Vector2(8377, 271)
 
-[node name="coin14" parent="." index="31" instance=ExtResource("3_5ioe4")]
+[node name="coin14" parent="." index="31" unique_id=1521678104 instance=ExtResource("3_5ioe4")]
 position = Vector2(8375, 421)
 
-[node name="coin15" parent="." index="32" instance=ExtResource("3_5ioe4")]
+[node name="coin15" parent="." index="32" unique_id=421343899 instance=ExtResource("3_5ioe4")]
 position = Vector2(8379, 558)
 
-[node name="coin16" parent="." index="33" instance=ExtResource("3_5ioe4")]
+[node name="coin16" parent="." index="33" unique_id=1521284049 instance=ExtResource("3_5ioe4")]
 position = Vector2(8377, 714)
 
 [connection signal="body_entered" from="to_lvl_3-2" to="." method="_on_to_lvl_3_2_body_entered"]

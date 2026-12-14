@@ -1,10 +1,10 @@
-[gd_scene load_steps=4 format=3 uid="uid://c1vwgu8ac0vyo"]
+[gd_scene format=3 uid="uid://c1vwgu8ac0vyo"]
 
 [ext_resource type="Script" uid="uid://c3ypw6c2vhebu" path="res://scripts/health_ui.gd" id="1_nc0x1"]
 [ext_resource type="Texture2D" uid="uid://qk3c06btqigu" path="res://UI/icons/icon_health.png" id="2_21wld"]
 [ext_resource type="Texture2D" uid="uid://d1xctae51tcyo" path="res://UI/icons/icon_health_damaged.png" id="3_q726p"]
 
-[node name="health_ui" type="Control"]
+[node name="health_ui" type="Control" unique_id=297042641]
 custom_minimum_size = Vector2(500, 100)
 layout_mode = 3
 anchors_preset = 0
@@ -14,12 +14,12 @@ script = ExtResource("1_nc0x1")
 health_icon = ExtResource("2_21wld")
 damaged_icon = ExtResource("3_q726p")
 
-[node name="GridContainer" type="GridContainer" parent="."]
+[node name="GridContainer" type="GridContainer" parent="." unique_id=554380549]
 custom_minimum_size = Vector2(500, 100)
-layout_direction = 3
 layout_mode = 1
 offset_right = 300.0
 offset_bottom = 100.0
+layout_direction = 3
 theme_override_constants/h_separation = 0
 theme_override_constants/v_separation = 0
 columns = 5

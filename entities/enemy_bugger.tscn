@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://dhcc7ut7bysg5"]
+[gd_scene format=3 uid="uid://dhcc7ut7bysg5"]
 
 [ext_resource type="Script" uid="uid://747gh2q2r0if" path="res://scripts/enemy_bugger.gd" id="1_gus5j"]
 [ext_resource type="Texture2D" uid="uid://dvlm21q16ey61" path="res://sprites/LittleFuck.png" id="2_gus5j"]
@@ -99,7 +99,7 @@ _data = {
 radius = 21.9893
 height = 96.1975
 
-[node name="Bugger" type="CharacterBody2D"]
+[node name="Bugger" type="CharacterBody2D" unique_id=681294064]
 collision_layer = 2
 collision_mask = 35
 script = ExtResource("1_gus5j")
@@ -107,28 +107,26 @@ lateral_move_speed = 200.0
 enemy_name = "bugger"
 metadata/_custom_type_script = "uid://cfo03mojq1dw6"
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=989125269]
 position = Vector2(0, -39)
 scale = Vector2(0.1, 0.1)
 texture = ExtResource("2_gus5j")
 hframes = 2
 vframes = 2
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D"]
-libraries = {
-&"": SubResource("AnimationLibrary_bdw4u")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D" unique_id=323390498]
+libraries/ = SubResource("AnimationLibrary_bdw4u")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1362902945]
 position = Vector2(0, -27)
 rotation = 1.5708
 shape = SubResource("CapsuleShape2D_gus5j")
 
-[node name="RayCast2D" type="RayCast2D" parent="."]
+[node name="RayCast2D" type="RayCast2D" parent="." unique_id=686807380]
 target_position = Vector2(0, 500)
 collision_mask = 32
 
-[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="."]
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=2107288774]
 position = Vector2(7.62939e-06, 102.5)
 scale = Vector2(20, 7.5)
 rect = Rect2(-10, -27, 20, 20)

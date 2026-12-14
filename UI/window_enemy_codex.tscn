@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://dvh0ahdtwerqv"]
+[gd_scene format=3 uid="uid://dvh0ahdtwerqv"]
 
 [ext_resource type="Script" uid="uid://bms2bq2kq7wi5" path="res://scripts/window_enemy_codex.gd" id="1_hposw"]
 [ext_resource type="Theme" uid="uid://bqe07dd6uhwpd" path="res://UI/theme_main.tres" id="2_b4n12"]
@@ -14,7 +14,7 @@ content_margin_right = 0.0
 color = Color(1, 1, 1, 1)
 thickness = 6
 
-[node name="window_enemy_codex" type="Control"]
+[node name="window_enemy_codex" type="Control" unique_id=2124707644]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -23,7 +23,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_hposw")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=432676644]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -32,7 +32,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.3483, 0.370087, 0.43, 1)
 
-[node name="MarginContainer" type="MarginContainer" parent="."]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=45027897]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -44,11 +44,11 @@ theme_override_constants/margin_top = 12
 theme_override_constants/margin_right = 16
 theme_override_constants/margin_bottom = 12
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=694482143]
 layout_mode = 2
 theme_override_constants/separation = 128
 
-[node name="TextureRect" type="TextureRect" parent="MarginContainer/HBoxContainer"]
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/HBoxContainer" unique_id=596612018]
 custom_minimum_size = Vector2(720, 720)
 layout_mode = 2
 size_flags_horizontal = 0
@@ -56,7 +56,7 @@ size_flags_vertical = 4
 expand_mode = 1
 stretch_mode = 4
 
-[node name="ReferenceRect" type="ReferenceRect" parent="MarginContainer/HBoxContainer/TextureRect"]
+[node name="ReferenceRect" type="ReferenceRect" parent="MarginContainer/HBoxContainer/TextureRect" unique_id=988916031]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -65,18 +65,18 @@ grow_horizontal = 2
 grow_vertical = 2
 border_width = 3.0
 
-[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer" unique_id=160224659]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/margin_top = 180
 theme_override_constants/margin_right = 256
 theme_override_constants/margin_bottom = 180
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer/MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer/MarginContainer" unique_id=997406805]
 layout_mode = 2
 theme_override_constants/separation = 3
 
-[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer"]
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer" unique_id=1799603182]
 layout_mode = 2
 theme = ExtResource("2_b4n12")
 theme_type_variation = &"HeaderLarge"
@@ -84,11 +84,11 @@ text = "Enemy Name"
 label_settings = SubResource("LabelSettings_6bsb4")
 autowrap_mode = 2
 
-[node name="HSeparator" type="HSeparator" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer"]
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer" unique_id=1907294241]
 layout_mode = 2
 theme_override_styles/separator = SubResource("StyleBoxLine_b4n12")
 
-[node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer"]
+[node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer" unique_id=493675339]
 layout_mode = 2
 size_flags_vertical = 3
 theme = ExtResource("2_b4n12")
@@ -96,7 +96,7 @@ theme_override_font_sizes/normal_font_size = 24
 text = "Enemy Description"
 fit_content = true
 
-[node name="Button" type="Button" parent="MarginContainer"]
+[node name="Button" type="Button" parent="MarginContainer" unique_id=872972470]
 custom_minimum_size = Vector2(128, 128)
 layout_mode = 2
 size_flags_horizontal = 8

@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://r04508sht065"]
+[gd_scene format=3 uid="uid://r04508sht065"]
 
 [ext_resource type="Script" uid="uid://c115r54xqvnrv" path="res://scripts/env_start.gd" id="1_lqlak"]
 [ext_resource type="Texture2D" uid="uid://b61taorm338i4" path="res://sprites/goal_ship.png" id="2_lqlak"]
@@ -186,15 +186,15 @@ _data = {
 &"set_crashed": SubResource("Animation_vbtad")
 }
 
-[node name="Start" type="Node2D"]
+[node name="Start" type="Node2D" unique_id=570181710]
 process_mode = 3
 z_index = -1
 script = ExtResource("1_lqlak")
 
-[node name="Node2D" type="Node2D" parent="."]
+[node name="Node2D" type="Node2D" parent="." unique_id=65118790]
 position = Vector2(0, -145.75)
 
-[node name="Sprite2D" type="Sprite2D" parent="Node2D"]
+[node name="Sprite2D" type="Sprite2D" parent="Node2D" unique_id=304920328]
 position = Vector2(-1.52588e-05, -9.09495e-13)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("2_lqlak")
@@ -202,28 +202,26 @@ hframes = 3
 vframes = 2
 frame = 4
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Node2D/Sprite2D"]
-libraries = {
-&"": SubResource("AnimationLibrary_t0u26")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Node2D/Sprite2D" unique_id=622364939]
+libraries/ = SubResource("AnimationLibrary_t0u26")
 
-[node name="Fire" parent="Node2D" instance=ExtResource("3_vbtad")]
+[node name="Fire" parent="Node2D" unique_id=866212583 instance=ExtResource("3_vbtad")]
 visible = false
 position = Vector2(51.955, 49.575)
 rotation = 0.18675
 scale = Vector2(1.21, 2.145)
 
-[node name="Sparks" parent="Node2D" instance=ExtResource("3_lvyxb")]
+[node name="Sparks" parent="Node2D" unique_id=775755634 instance=ExtResource("3_lvyxb")]
 position = Vector2(41, 19)
 
-[node name="Explosion" parent="Node2D" instance=ExtResource("5_vbtad")]
+[node name="Explosion" parent="Node2D" unique_id=2057041865 instance=ExtResource("5_vbtad")]
 position = Vector2(31, -28.25)
 scale = Vector2(1.392, 1.328)
 
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=484899680]
 process_mode = 3
 
-[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="CanvasLayer"]
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="CanvasLayer" unique_id=998314922]
 offset_right = 1920.0
 offset_bottom = 1080.0
 expand = true

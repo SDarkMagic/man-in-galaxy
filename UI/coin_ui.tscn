@@ -1,10 +1,10 @@
-[gd_scene load_steps=4 format=3 uid="uid://dr6wjnkmdu0nk"]
+[gd_scene format=3 uid="uid://dr6wjnkmdu0nk"]
 
 [ext_resource type="Script" uid="uid://b28ll6y3ja2d1" path="res://scripts/coin_ui.gd" id="1_rjbf3"]
 [ext_resource type="Texture2D" uid="uid://colsg588dy4s6" path="res://UI/icons/euro.png" id="2_rjbf3"]
 [ext_resource type="AudioStream" uid="uid://bhc04sqjenm7q" path="res://sound/item_coin_collect.wav" id="3_nhnys"]
 
-[node name="coin_ui" type="Control"]
+[node name="coin_ui" type="Control" unique_id=1285825771]
 custom_minimum_size = Vector2(284, 96)
 layout_mode = 3
 anchor_right = 0.148
@@ -13,14 +13,14 @@ offset_right = -0.160004
 offset_bottom = -0.120003
 script = ExtResource("1_rjbf3")
 
-[node name="TextureRect" type="TextureRect" parent="."]
+[node name="TextureRect" type="TextureRect" parent="." unique_id=328218364]
 layout_mode = 0
 offset_right = 96.0
 offset_bottom = 96.0
 texture = ExtResource("2_rjbf3")
 expand_mode = 1
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=88845934]
 custom_minimum_size = Vector2(0, 96)
 layout_mode = 1
 anchors_preset = 6
@@ -39,5 +39,5 @@ theme_override_font_sizes/font_size = 64
 text = "0"
 vertical_alignment = 2
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1901867291]
 stream = ExtResource("3_nhnys")

@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://caa0y02m270qw"]
+[gd_scene format=3 uid="uid://caa0y02m270qw"]
 
 [sub_resource type="Curve" id="Curve_hnkih"]
 _data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.780645, 0.315345), -2.3156, -2.82184, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
@@ -25,7 +25,7 @@ scale_max = 14.0
 scale_curve = SubResource("CurveTexture_6ccui")
 alpha_curve = SubResource("CurveTexture_c2pqa")
 
-[node name="Sparks" type="GPUParticles2D"]
+[node name="Sparks" type="GPUParticles2D" unique_id=1443645116]
 self_modulate = Color(0.762931, 0.409244, 0.185144, 1)
 emitting = false
 amount = 50

@@ -1,4 +1,4 @@
-[gd_scene load_steps=14 format=3 uid="uid://kamvarj7bikm"]
+[gd_scene format=3 uid="uid://kamvarj7bikm"]
 
 [ext_resource type="Script" uid="uid://bm0577teo3pqt" path="res://scripts/helmet_health_ui.gd" id="1_rq7tf"]
 [ext_resource type="Texture2D" uid="uid://f6hpcton8fh2" path="res://sprites/Helmet.png" id="2_n5phb"]
@@ -164,7 +164,7 @@ _data = {
 &"damage_7": SubResource("Animation_8rie4")
 }
 
-[node name="helmet_health" type="Control"]
+[node name="helmet_health" type="Control" unique_id=88913705]
 custom_minimum_size = Vector2(200, 96)
 layout_mode = 3
 anchors_preset = 0
@@ -172,7 +172,7 @@ offset_right = 150.0
 offset_bottom = 96.0
 script = ExtResource("1_rq7tf")
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=1531034988]
 layout_mode = 1
 anchors_preset = 6
 anchor_left = 1.0
@@ -189,14 +189,12 @@ label_settings = SubResource("LabelSettings_n5phb")
 horizontal_alignment = 2
 vertical_alignment = 1
 
-[node name="Helmet" type="Sprite2D" parent="."]
+[node name="Helmet" type="Sprite2D" parent="." unique_id=1658663032]
 z_index = 1
 position = Vector2(50, 50)
 scale = Vector2(0.1, 0.1)
 texture = ExtResource("2_n5phb")
 hframes = 9
 
-[node name="HelmetAnimation" type="AnimationPlayer" parent="Helmet"]
-libraries = {
-&"": SubResource("AnimationLibrary_cgp7q")
-}
+[node name="HelmetAnimation" type="AnimationPlayer" parent="Helmet" unique_id=1241153733]
+libraries/ = SubResource("AnimationLibrary_cgp7q")

@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://ca45cpse0xc3y"]
+[gd_scene format=3 uid="uid://ca45cpse0xc3y"]
 
 [ext_resource type="Script" uid="uid://dbbghj67dwnp6" path="res://scripts/enemy_gumber.gd" id="1_qk3g1"]
 [ext_resource type="Texture2D" uid="uid://blghonaavp80d" path="res://sprites/Gumber.png" id="2_4apq3"]
@@ -126,38 +126,36 @@ _data = {
 &"move_right": SubResource("Animation_l2462")
 }
 
-[node name="EnemyGumber" type="CharacterBody2D"]
+[node name="EnemyGumber" type="CharacterBody2D" unique_id=1596554669]
 collision_layer = 2
 collision_mask = 43
 script = ExtResource("1_qk3g1")
 width = 110.0
 enemy_name = "gumber"
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1028174477]
 position = Vector2(-9.53674e-07, -47)
 scale = Vector2(0.107, 0.0966047)
 texture = ExtResource("2_4apq3")
 hframes = 3
 vframes = 2
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D"]
-libraries = {
-&"": SubResource("AnimationLibrary_7net8")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D" unique_id=457697169]
+libraries/ = SubResource("AnimationLibrary_7net8")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1537003633]
 position = Vector2(-4, -48)
 shape = ExtResource("4_l2462")
 
-[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="."]
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=830201446]
 rect = Rect2(-150, -150, 300, 300)
 
-[node name="RayCast2D" type="RayCast2D" parent="."]
+[node name="RayCast2D" type="RayCast2D" parent="." unique_id=548535031]
 position = Vector2(35, 0)
 target_position = Vector2(0, 300)
 collision_mask = 40
 
-[node name="RayCast2D2" type="RayCast2D" parent="."]
+[node name="RayCast2D2" type="RayCast2D" parent="." unique_id=327973698]
 position = Vector2(-35, 0)
 target_position = Vector2(0, 300)
 collision_mask = 40

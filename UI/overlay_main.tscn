@@ -1,14 +1,14 @@
-[gd_scene load_steps=5 format=3 uid="uid://bbn6dra2pvtps"]
+[gd_scene format=3 uid="uid://bbn6dra2pvtps"]
 
 [ext_resource type="PackedScene" uid="uid://dr6wjnkmdu0nk" path="res://UI/coin_ui.tscn" id="1_54v1r"]
 [ext_resource type="Script" uid="uid://cdn6e2vrsvi3p" path="res://scripts/overlay_main.gd" id="1_taq8u"]
 [ext_resource type="PackedScene" uid="uid://c1vwgu8ac0vyo" path="res://UI/health_ui.tscn" id="2_fo12r"]
 [ext_resource type="PackedScene" uid="uid://kamvarj7bikm" path="res://UI/helmet_health_ui.tscn" id="3_fo12r"]
 
-[node name="overlay_main" type="CanvasLayer"]
+[node name="overlay_main" type="CanvasLayer" unique_id=513032656]
 script = ExtResource("1_taq8u")
 
-[node name="Control" type="Control" parent="."]
+[node name="Control" type="Control" parent="." unique_id=216303847]
 custom_minimum_size = Vector2(1800, 96)
 layout_mode = 3
 anchors_preset = 5
@@ -20,7 +20,7 @@ offset_right = 900.0
 offset_bottom = 126.0
 grow_horizontal = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Control"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Control" unique_id=1892256290]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -29,14 +29,14 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 32
 
-[node name="coin_ui" parent="Control/HBoxContainer" instance=ExtResource("1_54v1r")]
+[node name="coin_ui" parent="Control/HBoxContainer" unique_id=1852244861 instance=ExtResource("1_54v1r")]
 layout_mode = 2
 size_flags_horizontal = 0
 
-[node name="health_ui" parent="Control/HBoxContainer" instance=ExtResource("2_fo12r")]
+[node name="health_ui" parent="Control/HBoxContainer" unique_id=547781235 instance=ExtResource("2_fo12r")]
 layout_mode = 2
 size_flags_horizontal = 10
 
-[node name="helmet_health" parent="Control/HBoxContainer" instance=ExtResource("3_fo12r")]
+[node name="helmet_health" parent="Control/HBoxContainer" unique_id=1918880547 instance=ExtResource("3_fo12r")]
 layout_mode = 2
 size_flags_horizontal = 8
