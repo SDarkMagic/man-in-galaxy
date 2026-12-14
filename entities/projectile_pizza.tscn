@@ -1,25 +1,25 @@
-[gd_scene load_steps=3 format=3 uid="uid://b2ww36wl88sug"]
+[gd_scene format=3 uid="uid://b2ww36wl88sug"]
 
 [ext_resource type="Script" uid="uid://s156g2bv3pxu" path="res://scripts/projectile_pizza.gd" id="1_2xlrw"]
 [ext_resource type="Texture2D" uid="uid://boht3qlf82yhd" path="res://sprites/projectile_pizza.png" id="2_0pay2"]
 
-[node name="Projectile" type="Node2D"]
+[node name="Projectile" type="Node2D" unique_id=257711508]
 script = ExtResource("1_2xlrw")
 metadata/_custom_type_script = "uid://df43kinei3dso"
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1579789909]
 position = Vector2(-1.90735e-06, -1.90735e-06)
 scale = Vector2(0.2, 0.2)
 texture = ExtResource("2_0pay2")
 
-[node name="Area2D" type="Area2D" parent="."]
+[node name="Area2D" type="Area2D" parent="." unique_id=1042268803]
 collision_layer = 4
 collision_mask = 3
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Area2D"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Area2D" unique_id=844387466]
 polygon = PackedVector2Array(-23, -19, 25, -6, -17, 20, -25, 1)
 
-[node name="Lifetime" type="Timer" parent="."]
+[node name="Lifetime" type="Timer" parent="." unique_id=569488080]
 wait_time = 10.0
 one_shot = true
 autostart = true

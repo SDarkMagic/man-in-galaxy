@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://cp6mxduwmv41q"]
+[gd_scene format=3 uid="uid://cp6mxduwmv41q"]
 
 [ext_resource type="Script" uid="uid://e8kw3yr1qolm" path="res://scripts/enemy_jersey.gd" id="1_7bf33"]
 [ext_resource type="Texture2D" uid="uid://crk8aetvnhrh1" path="res://sprites/NewJersey.png" id="2_ij8m8"]
@@ -71,7 +71,7 @@ _data = {
 [sub_resource type="CircleShape2D" id="CircleShape2D_umpbm"]
 radius = 495.6
 
-[node name="Jersey" type="CharacterBody2D"]
+[node name="Jersey" type="CharacterBody2D" unique_id=1438425016]
 scale = Vector2(0.152184, 0.152184)
 collision_layer = 2
 collision_mask = 41
@@ -83,21 +83,19 @@ width = 150.0
 enemy_name = "jersey"
 metadata/_custom_type_script = "uid://cfo03mojq1dw6"
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=564102633]
 position = Vector2(0, -3.05176e-05)
 texture = ExtResource("2_ij8m8")
 hframes = 2
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D"]
-libraries = {
-&"": SubResource("AnimationLibrary_w31ew")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D" unique_id=1206849521]
+libraries/ = SubResource("AnimationLibrary_w31ew")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1185866596]
 position = Vector2(-39.4259, 13.142)
 shape = SubResource("CircleShape2D_umpbm")
 
-[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="."]
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=1542181416]
 position = Vector2(3.05176e-05, -9.15527e-05)
 scale = Vector2(114.992, 114.992)
 

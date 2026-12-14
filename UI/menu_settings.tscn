@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://bnsdt3s1adxic"]
+[gd_scene format=3 uid="uid://bnsdt3s1adxic"]
 
 [ext_resource type="Script" uid="uid://c5mal44xlqmf3" path="res://scripts/window_settings.gd" id="1_jcve1"]
 [ext_resource type="Texture2D" uid="uid://cp7qjgbd5oalp" path="res://UI/icons/btn_back_arrow.png" id="2_84l4u"]
@@ -57,7 +57,7 @@ _data = {
 &"slide_in": SubResource("Animation_wqn67")
 }
 
-[node name="Menuettings" type="Control"]
+[node name="Menuettings" type="Control" unique_id=850245636]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -68,7 +68,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_jcve1")
 
-[node name="MarginContainer" type="MarginContainer" parent="."]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1944950955]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -80,10 +80,10 @@ theme_override_constants/margin_top = 32
 theme_override_constants/margin_right = 64
 theme_override_constants/margin_bottom = 32
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=772417885]
 layout_mode = 2
 
-[node name="VolumeLabel" type="Label" parent="MarginContainer/VBoxContainer"]
+[node name="VolumeLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=34562993]
 layout_mode = 2
 size_flags_horizontal = 4
 theme = ExtResource("5_wgyuh")
@@ -91,33 +91,33 @@ theme_type_variation = &"HeaderLarge"
 text = "Volume Settings"
 horizontal_alignment = 1
 
-[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer"]
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=108728587]
 custom_minimum_size = Vector2(720, 0)
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_constants/separation = 12
 theme_override_styles/separator = SubResource("StyleBoxFlat_hyse6")
 
-[node name="AudioControls" parent="MarginContainer/VBoxContainer" instance=ExtResource("6_vm01u")]
+[node name="AudioControls" parent="MarginContainer/VBoxContainer" unique_id=500714400 instance=ExtResource("6_vm01u")]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="HSeparator2" type="HSeparator" parent="MarginContainer/VBoxContainer"]
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=1823079391]
 custom_minimum_size = Vector2(720, 0)
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_constants/separation = 12
 theme_override_styles/separator = SubResource("StyleBoxFlat_hyse6")
 
-[node name="WindowModeLabel" type="Label" parent="MarginContainer/VBoxContainer"]
+[node name="WindowModeLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1115679896]
 layout_mode = 2
 theme = ExtResource("5_wgyuh")
 theme_type_variation = &"HeaderLarge"
 text = "Window Mode"
 horizontal_alignment = 1
 
-[node name="OptionButton" type="OptionButton" parent="MarginContainer/VBoxContainer"]
+[node name="OptionButton" type="OptionButton" parent="MarginContainer/VBoxContainer" unique_id=729774657]
 custom_minimum_size = Vector2(640, 100)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -131,14 +131,14 @@ popup/item_1/id = 1
 popup/item_2/text = "Borderless Windowed"
 popup/item_2/id = 2
 
-[node name="HSeparator3" type="HSeparator" parent="MarginContainer/VBoxContainer"]
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=1903614868]
 custom_minimum_size = Vector2(720, 0)
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_constants/separation = 12
 theme_override_styles/separator = SubResource("StyleBoxFlat_hyse6")
 
-[node name="ControlsButton" type="Button" parent="MarginContainer/VBoxContainer"]
+[node name="ControlsButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=650907063]
 custom_minimum_size = Vector2(640, 256)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -148,7 +148,7 @@ action_mode = 0
 text = "Controls"
 icon_alignment = 1
 
-[node name="BackButton" type="TextureButton" parent="MarginContainer"]
+[node name="BackButton" type="TextureButton" parent="MarginContainer" unique_id=127570438]
 custom_minimum_size = Vector2(233, 131)
 layout_mode = 2
 size_flags_horizontal = 0
@@ -159,14 +159,12 @@ texture_focused = ExtResource("4_78fv5")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="MenuControls" parent="." instance=ExtResource("7_84l4u")]
+[node name="MenuControls" parent="." unique_id=144568807 instance=ExtResource("7_84l4u")]
 visible = false
 layout_mode = 1
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_732rx")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=557489908]
+libraries/ = SubResource("AnimationLibrary_732rx")
 
 [connection signal="item_selected" from="MarginContainer/VBoxContainer/OptionButton" to="." method="_on_option_button_item_selected"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/ControlsButton" to="." method="_on_controls_button_pressed"]

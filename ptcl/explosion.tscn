@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3 uid="uid://pffo3nwq11ly"]
+[gd_scene format=3 uid="uid://pffo3nwq11ly"]
 
 [ext_resource type="PackedScene" uid="uid://caa0y02m270qw" path="res://ptcl/sparks.tscn" id="1_5rjd3"]
 
@@ -11,8 +11,8 @@ offset = Vector3(0, -69.57, 0)
 [sub_resource type="NoiseTexture2D" id="NoiseTexture2D_qr5a4"]
 width = 25
 height = 25
-invert = true
 noise = SubResource("FastNoiseLite_flkag")
+invert = true
 
 [sub_resource type="Curve" id="Curve_vqedg"]
 _data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.458064, 0.890117), -0.792181, -1.55579, 0, 0, Vector2(0.996774, 0), -0.365992, 0.0, 0, 0]
@@ -46,7 +46,7 @@ alpha_curve = SubResource("CurveTexture_ryg8y")
 hue_variation_min = -0.01
 hue_variation_max = 0.32
 
-[node name="GPUParticles2D" type="GPUParticles2D"]
+[node name="GPUParticles2D" type="GPUParticles2D" unique_id=1432769082]
 self_modulate = Color(0.791913, 0.319406, 0.178236, 1)
 amount = 10
 texture = SubResource("NoiseTexture2D_qr5a4")
@@ -55,4 +55,4 @@ speed_scale = 0.65
 explosiveness = 0.1
 process_material = SubResource("ParticleProcessMaterial_iow00")
 
-[node name="Sparks" parent="." instance=ExtResource("1_5rjd3")]
+[node name="Sparks" parent="." unique_id=1883388657 instance=ExtResource("1_5rjd3")]

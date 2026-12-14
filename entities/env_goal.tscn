@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://c1acfrb8caivw"]
+[gd_scene format=3 uid="uid://c1acfrb8caivw"]
 
 [ext_resource type="Script" uid="uid://bae837coevqes" path="res://scripts/env_goal.gd" id="1_5nh7v"]
 [ext_resource type="Texture2D" uid="uid://b61taorm338i4" path="res://sprites/goal_ship.png" id="1_auuct"]
@@ -132,12 +132,12 @@ _data = {
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_d1627"]
 size = Vector2(254, 434)
 
-[node name="Goal" type="Node2D"]
+[node name="Goal" type="Node2D" unique_id=950870928]
 script = ExtResource("1_5nh7v")
 
-[node name="Node2D" type="Node2D" parent="."]
+[node name="Node2D" type="Node2D" parent="." unique_id=317294788]
 
-[node name="Sprite2D" type="Sprite2D" parent="Node2D"]
+[node name="Sprite2D" type="Sprite2D" parent="Node2D" unique_id=505995967]
 position = Vector2(-1.52588e-05, -9.09495e-13)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("1_auuct")
@@ -145,24 +145,22 @@ hframes = 3
 vframes = 2
 frame = 1
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Node2D/Sprite2D"]
-libraries = {
-&"": SubResource("AnimationLibrary_t0u26")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Node2D/Sprite2D" unique_id=44926911]
+libraries/ = SubResource("AnimationLibrary_t0u26")
 
-[node name="Area2D" type="Area2D" parent="Node2D"]
+[node name="Area2D" type="Area2D" parent="Node2D" unique_id=1875370715]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Area2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Area2D" unique_id=1688189807]
 position = Vector2(9, -24)
 shape = SubResource("RectangleShape2D_d1627")
 
-[node name="Fire" parent="Node2D" instance=ExtResource("2_tu6di")]
+[node name="Fire" parent="Node2D" unique_id=2138098131 instance=ExtResource("2_tu6di")]
 visible = false
 position = Vector2(0, 95)
 rotation = -3.14159
 scale = Vector2(1.14485, 2.14485)
 
-[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1260962428]
 
 [connection signal="disable_goal" from="." to="." method="_on_disable_goal"]
 [connection signal="body_entered" from="Node2D/Area2D" to="." method="_on_area_2d_body_entered"]

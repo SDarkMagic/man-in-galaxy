@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://dr5dbgcwuq7mm"]
+[gd_scene format=3 uid="uid://dr5dbgcwuq7mm"]
 
 [ext_resource type="Script" uid="uid://bsckmwkg28fdn" path="res://scripts/enemy_katrina.gd" id="1_arnln"]
 [ext_resource type="Texture2D" uid="uid://bbnu3rn30jcoj" path="res://sprites/Katrina.png" id="2_a3tdj"]
@@ -67,7 +67,7 @@ _data = {
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6q5g3"]
 size = Vector2(156, 168)
 
-[node name="enemy_katrina" type="CharacterBody2D"]
+[node name="enemy_katrina" type="CharacterBody2D" unique_id=1291090484]
 collision_layer = 2
 collision_mask = 41
 script = ExtResource("1_arnln")
@@ -78,26 +78,24 @@ width = 2.0
 enemy_name = "katrina"
 metadata/_custom_type_script = "uid://cfo03mojq1dw6"
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1745979663]
 position = Vector2(0, -80)
 scale = Vector2(0.1905, 0.1905)
 texture = ExtResource("2_a3tdj")
 hframes = 2
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D"]
-libraries = {
-&"": SubResource("AnimationLibrary_os566")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D" unique_id=473562692]
+libraries/ = SubResource("AnimationLibrary_os566")
 
-[node name="Sparks" parent="Sprite2D" instance=ExtResource("3_a3tdj")]
+[node name="Sparks" parent="Sprite2D" unique_id=1266714 instance=ExtResource("3_a3tdj")]
 position = Vector2(0, 57.78)
 scale = Vector2(4.315, 4.315)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=380961638]
 position = Vector2(0, -84)
 shape = SubResource("RectangleShape2D_6q5g3")
 
-[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="."]
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=618852594]
 rect = Rect2(-225, -225, 450, 450)
 
 [connection signal="screen_entered" from="VisibleOnScreenEnabler2D" to="." method="register_enemy_seen"]

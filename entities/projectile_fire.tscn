@@ -1,4 +1,4 @@
-[gd_scene load_steps=13 format=3 uid="uid://b3dvwtrll5omd"]
+[gd_scene format=3 uid="uid://b3dvwtrll5omd"]
 
 [ext_resource type="Script" uid="uid://e8huocclxlud" path="res://scripts/projectile_fire.gd" id="1_qnf2j"]
 [ext_resource type="Texture2D" uid="uid://di1ftauufbmqp" path="res://sprites/projectile_fire.png" id="2_qnf2j"]
@@ -110,36 +110,34 @@ hue_variation_min = -2.23517e-08
 hue_variation_max = 0.18
 hue_variation_curve = SubResource("CurveTexture_12sgq")
 
-[node name="Projectile" type="Node2D"]
+[node name="Projectile" type="Node2D" unique_id=1201758572]
 script = ExtResource("1_qnf2j")
 metadata/_custom_type_script = "uid://df43kinei3dso"
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1180034866]
 position = Vector2(5.68434e-14, 1.90735e-06)
 scale = Vector2(0.4, 0.4)
 texture = ExtResource("2_qnf2j")
 hframes = 2
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D"]
-libraries = {
-&"": SubResource("AnimationLibrary_pyoi6")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D" unique_id=1468754651]
+libraries/ = SubResource("AnimationLibrary_pyoi6")
 
-[node name="Area2D" type="Area2D" parent="."]
+[node name="Area2D" type="Area2D" parent="." unique_id=1336034655]
 collision_layer = 4
 collision_mask = 3
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Area2D"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Area2D" unique_id=2037079551]
 position = Vector2(2.38419e-07, 0)
 scale = Vector2(1.89852, 1.89852)
 polygon = PackedVector2Array(16.3285, -11.0613, 26.863, 0.526726, 24.7561, 5.26726, 20.5423, 9.48108, 5.79399, 13.6949, -3.16036, 12.6414, -12.1147, 8.95435, -26.3363, 2.63363, -18.9622, -6.84744, 4.21381, -13.6949)
 
-[node name="Lifetime" type="Timer" parent="."]
+[node name="Lifetime" type="Timer" parent="." unique_id=1546406627]
 wait_time = 10.0
 one_shot = true
 autostart = true
 
-[node name="sparks_ambient" type="GPUParticles2D" parent="."]
+[node name="sparks_ambient" type="GPUParticles2D" parent="." unique_id=222246006]
 position = Vector2(7, 0)
 emitting = false
 amount = 10
