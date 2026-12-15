@@ -32,7 +32,7 @@ func _instantiate_projectile() -> Node2D:
 	var projectile = projectile_scene.instantiate()
 	projectile.max_speed = projectile_speed
 	projectile.position = $FireOutlet.global_position
-	projectile.team = "enemy"
+	projectile.team = GlobalConstants.Team.ENEMY
 	get_tree().root.add_child(projectile)
 	return projectile
 			

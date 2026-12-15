@@ -73,7 +73,11 @@ func use_attack():
 		EventController.emit_signal("damage_player", 3)
 	$Helmet/HelmetAnimation.play(helmet_anim_name)
 	
-		
+func shoot_gun():
+	context_action_active = true
+	$Raygun.fire(look_direction)
+	context_action_active = false
+	
 func jump():
 	var jump_height = (_jump_height * GameManager.DEFAULT_GRAVITY) / get_gravity().y
 	jump_velocity = ((2.0 * jump_height) / (_jump_time_to_peak / get_gravity().y)) * -1.0
@@ -91,6 +95,10 @@ func handle_input(delta: float):
 		
 	if Input.is_action_just_pressed("attack"):
 		use_attack()
+		
+	if Input.is_action_just_pressed("shoot"):
+		shoot_gun()
+	
 	# Handle jump.
 	if Input.is_action_just_pressed("jump") and is_on_floor():
 		play_sound_on_player("player_jump")

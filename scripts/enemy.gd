@@ -3,6 +3,7 @@ class_name Enemy extends CharacterBody2D
 @export var mass : float = 50.0
 @export var width : float = 20.0
 @export var enemy_name : String
+@export var max_health : int = 1
 var is_dead : bool = false
 
 # Enemy Sound effects
@@ -14,6 +15,7 @@ var is_dead : bool = false
 	"idle": null
 }
 @onready var idle_audio_delay : Timer = Timer.new()
+@onready var health : int = max_health
 var idle_audio_looping_auto : bool = true
 
 

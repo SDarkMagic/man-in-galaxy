@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://feo76xjnh8yl"]
+
+[ext_resource type="Script" uid="uid://cc4av88xg5wwg" path="res://scripts/raygun.gd" id="1_ewglx"]
+[ext_resource type="Texture2D" uid="uid://lo38iulkksuq" path="res://sprites/FloatingPlatform.png" id="2_6bfu2"]
+[ext_resource type="PackedScene" uid="uid://cew86bf1wh0eg" path="res://entities/projectile_raygun_bolt.tscn" id="2_48hvp"]
+
+[node name="Raygun" type="Node2D" unique_id=1066664271]
+script = ExtResource("1_ewglx")
+projectile_scene = ExtResource("2_48hvp")
+
+[node name="FireOffset" type="Node2D" parent="." unique_id=695406703]
+position = Vector2(21.999994, 0)
+scale = Vector2(0.051321167, 0.041666668)
+
+[node name="Raygun" type="Sprite2D" parent="." unique_id=1460159413]
+scale = Vector2(0.051321167, 0.041666668)
+texture = ExtResource("2_6bfu2")

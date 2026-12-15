@@ -16,7 +16,7 @@ func _on_lifetime_timeout() -> void:
 	self.queue_free()
 
 func _on_area_2d_body_entered(body: Node2D) -> void:
-	if body is Player && team == "enemy":
+	if body is Player && team == GlobalConstants.Team.ENEMY:
 		EventController.emit_signal("damage_player", 1)
 		self.queue_free()
 	pass # Replace with function body.

@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://f6hpcton8fh2" path="res://sprites/Helmet.png" id="3_e4p34"]
 [ext_resource type="Shape2D" uid="uid://d4ddq86dd3cpn" path="res://collision/player_default.tres" id="3_qly61"]
 [ext_resource type="Shape2D" uid="uid://dnsmterj6rn3h" path="res://collision/player_crouch.tres" id="4_qsoyl"]
+[ext_resource type="PackedScene" uid="uid://feo76xjnh8yl" path="res://entities/raygun.tscn" id="6_qsoyl"]
 
 [sub_resource type="Animation" id="Animation_rfe5m"]
 length = 0.001
@@ -785,6 +786,9 @@ shape = SubResource("CircleShape2D_ef06p")
 [node name="InvulnTimer" type="Timer" parent="." unique_id=2092613731]
 wait_time = 0.4
 one_shot = true
+
+[node name="Raygun" parent="." unique_id=1066664271 instance=ExtResource("6_qsoyl")]
+position = Vector2(41, -70)
 
 [connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]
 [connection signal="body_entered" from="Hitbox" to="." method="_on_hitbox_body_entered"]

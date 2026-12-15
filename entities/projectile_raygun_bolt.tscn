@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cew86bf1wh0eg"]
+
+[ext_resource type="PackedScene" uid="uid://dhm2usjaq4u0j" path="res://entities/projectile.tscn" id="1_xtja7"]
+[ext_resource type="Texture2D" uid="uid://lo38iulkksuq" path="res://sprites/FloatingPlatform.png" id="2_wrffb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8237e"]
+size = Vector2(50, 21)
+
+[node name="ProjectileRaygunBolt" unique_id=899158780 instance=ExtResource("1_xtja7")]
+team = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="." index="0" unique_id=1530276346]
+position = Vector2(9, 0)
+scale = Vector2(0.052083347, 0.048449613)
+texture = ExtResource("2_wrffb")
+
+[node name="CollisionShape2D" parent="Area2D" parent_id_path=PackedInt32Array(874061247) index="0" unique_id=1012460424]
+position = Vector2(9, -0.5)
+shape = SubResource("RectangleShape2D_8237e")
+
+[node name="Lifetime" parent="." index="2" unique_id=591365160]
+wait_time = 15.0
