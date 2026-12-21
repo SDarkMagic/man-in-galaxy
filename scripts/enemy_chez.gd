@@ -60,7 +60,6 @@ func _instantiate_projectile() -> Node2D:
 	var projectile = projectile_scene.instantiate()
 	projectile.max_speed = projectile_speed
 	projectile.position = $PizzaSpitter.global_position
-	projectile.team = "enemy"
 	get_tree().root.add_child(projectile)
 	return projectile
 

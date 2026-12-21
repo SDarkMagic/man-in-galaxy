@@ -49,6 +49,11 @@ func _ready() -> void:
 	_init_audio_player()
 	pass
 	
+func take_damage(damage: int) -> void:
+	health -= damage
+	if health <= 0:
+		kill()
+	
 func kill():
 	is_dead = true
 	await play_death_sound()

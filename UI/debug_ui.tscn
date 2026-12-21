@@ -22,3 +22,11 @@ offset_top = 16.685
 offset_right = 40.0
 offset_bottom = 39.685
 text = "0.0"
+
+[node name="ammo_count" type="Label" parent="." unique_id=1835985920]
+layout_mode = 0
+offset_left = 265.0
+offset_top = 5.0
+offset_right = 305.0
+offset_bottom = 28.0
+text = "0"

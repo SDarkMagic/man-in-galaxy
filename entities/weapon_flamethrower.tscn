@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://blc1w8ddg7ukp"]
+
+[ext_resource type="Script" uid="uid://ch2qen1suvc5l" path="res://scripts/weapon_flamethrower.gd" id="1_d6s7k"]
+[ext_resource type="PackedScene" uid="uid://dvgm8qwg02xds" path="res://entities/beam_fire.tscn" id="2_rrfb5"]
+[ext_resource type="Texture2D" uid="uid://lo38iulkksuq" path="res://sprites/FloatingPlatform.png" id="3_yhx47"]
+
+[node name="WeaponFlamethrower" type="Node2D" unique_id=1066664271]
+script = ExtResource("1_d6s7k")
+projectile_scene = ExtResource("2_rrfb5")
+weapon_type = 3
+
+[node name="FireOffset" type="Node2D" parent="." unique_id=695406703]
+position = Vector2(21.999994, 0)
+scale = Vector2(0.051321167, 0.041666668)
+
+[node name="Flamethrower" type="Sprite2D" parent="." unique_id=1460159413]
+scale = Vector2(0.051321167, 0.041666668)
+texture = ExtResource("3_yhx47")

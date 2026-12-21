@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://2qrd1knjcowr"]
+
+[ext_resource type="Script" uid="uid://cuedca0jm7n7u" path="res://scripts/beam.gd" id="1_vttdf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gaa8c"]
+
+[node name="Beam" type="Node2D" unique_id=1127072956]
+script = ExtResource("1_vttdf")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1043158815]
+collision_layer = 4
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1737440261]
+position = Vector2(5.5, 0.5)
+shape = SubResource("RectangleShape2D_gaa8c")
+
+[node name="Lifetime" type="Timer" parent="." unique_id=1376083239]
+one_shot = true
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="timeout" from="Lifetime" to="." method="_on_lifetime_timeout"]

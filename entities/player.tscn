@@ -5,7 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://f6hpcton8fh2" path="res://sprites/Helmet.png" id="3_e4p34"]
 [ext_resource type="Shape2D" uid="uid://d4ddq86dd3cpn" path="res://collision/player_default.tres" id="3_qly61"]
 [ext_resource type="Shape2D" uid="uid://dnsmterj6rn3h" path="res://collision/player_crouch.tres" id="4_qsoyl"]
-[ext_resource type="PackedScene" uid="uid://feo76xjnh8yl" path="res://entities/raygun.tscn" id="6_qsoyl"]
+[ext_resource type="PackedScene" uid="uid://bewcduv5v63k2" path="res://entities/weapon_raygun.tscn" id="6_qsoyl"]
+[ext_resource type="PackedScene" uid="uid://blc1w8ddg7ukp" path="res://entities/weapon_flamethrower.tscn" id="7_6nm46"]
 
 [sub_resource type="Animation" id="Animation_rfe5m"]
 length = 0.001
@@ -730,6 +731,7 @@ jump_time_to_peak = 0.4
 jump_time_to_descent = 0.25
 _jump_height = 500.0
 sound_names = Array[String](["player_dead", "player_dead_helmet", "player_step_grass", "player_step_metal", "player_jump", "helmet_shatter", "helmet_hit"])
+starting_weapon = 3
 
 [node name="Lard" type="Sprite2D" parent="." unique_id=876898067]
 z_index = 1
@@ -787,8 +789,13 @@ shape = SubResource("CircleShape2D_ef06p")
 wait_time = 0.4
 one_shot = true
 
-[node name="Raygun" parent="." unique_id=1066664271 instance=ExtResource("6_qsoyl")]
+[node name="Weapons" type="Node2D" parent="." unique_id=2126266171]
 position = Vector2(41, -70)
+
+[node name="WeaponRaygun" parent="Weapons" unique_id=1066664271 instance=ExtResource("6_qsoyl")]
+is_unlocked = true
+
+[node name="WeaponFlamethrower" parent="Weapons" unique_id=1273090241 instance=ExtResource("7_6nm46")]
 
 [connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]
 [connection signal="body_entered" from="Hitbox" to="." method="_on_hitbox_body_entered"]

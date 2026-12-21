@@ -16,6 +16,8 @@ var player_current_health : int = GameManager.PLAYER_TOTAL_HEALTH
 var jump_velocity : float = 0.1
 var jump_gravity : float = 0.1
 var fall_gravity : float = GameManager.DEFAULT_GRAVITY
+@export var starting_weapon: GlobalConstants.GunModes = GlobalConstants.GunModes.RAYGUN
+@onready var current_weapon : Weapon # Use this variable in any attack function calls for the guns, that way we don't need to manually select children when the weapon gets changed
 @onready var animator = $Lard/PlayerAnimation
 var sounds : Dictionary = {}
 @onready var is_dead : bool = false
@@ -34,6 +36,7 @@ func _ready() -> void:
 	EventController.connect("level_start", _level_started_callback)
 	$Lard/PlayerAnimation.play("RESET")
 	$Helmet/HelmetAnimation.play("RESET")
+	swap_weapons(starting_weapon)
 	$".".hide()
 
 func animate_player():
@@ -75,7 +78,7 @@ func use_attack():
 	
 func shoot_gun():
 	context_action_active = true
-	$Raygun.fire(look_direction)
+	current_weapon._attack(look_direction)
 	context_action_active = false
 	
 func jump():
@@ -163,7 +166,7 @@ func _on_hitbox_body_entered(body: Node2D) -> void:
 func _on_hitbox_area_entered(area: Area2D) -> void:
 	var entity = area.get_parent()
 	if entity is Projectile:
-		entity.team = "player"
+		entity.team = GlobalConstants.Team.PLAYER
 		entity.velocity *= -1
 		entity.rotation_degrees += 180
 		play_sound_on_helmet("helmet_hit")
@@ -236,6 +239,19 @@ func pan_camera(offset: Vector2, pan_duration: float) -> void:
 func reset_camera() -> void:
 	$Camera2D.position = Vector2(0, 0)
 
+# Weapons handling
+func swap_weapons(target_weapon: GlobalConstants.GunModes) -> void:
+	var weapons: Array = $Weapons.get_children()
+	for weapon: Weapon in weapons:
+		if weapon is not Weapon:
+			print(weapon, " was not of the Weapon type")
+			continue
+		if weapon.weapon_type == target_weapon:
+			current_weapon = weapon
+			weapon.visible = true
+		else:
+			weapon.visible = false # Force hide regardless of what the weapon is because it's cheaper than checking every single one's visibility first
+		
 
 func _on_invuln_timer_timeout() -> void:
 	is_invuln = false

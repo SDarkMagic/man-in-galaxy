@@ -8,6 +8,7 @@ size = Vector2(50, 21)
 
 [node name="ProjectileRaygunBolt" unique_id=899158780 instance=ExtResource("1_xtja7")]
 team = 1
+ammo_to_consume = 1
 
 [node name="Sprite2D" type="Sprite2D" parent="." index="0" unique_id=1530276346]
 position = Vector2(9, 0)

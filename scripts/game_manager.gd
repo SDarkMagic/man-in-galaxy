@@ -6,6 +6,8 @@ var coins_collected : int = 0
 const PLAYER_TOTAL_HEALTH : int = 3
 const MAX_HELMET_HEALTH : int = 7
 const DEFAULT_GRAVITY: float  = 980.0
+var max_ammo: int = 5
+var current_ammo: float = max_ammo
 var player_current_health : int = PLAYER_TOTAL_HEALTH
 var runtime_gamedata_flags : Dictionary
 const controllable_audio_busses : Array[String] = [
