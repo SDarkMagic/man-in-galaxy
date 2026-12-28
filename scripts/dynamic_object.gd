@@ -8,15 +8,15 @@ func _ready() -> void:
 	pass # Replace with function body.
 
 func grab(grabber: Node2D) -> void:
-	reparent(grabber)
+	call_deferred("reparent", grabber)
 	is_grabbed = true
-	$CollisionShape2D.disabled = true
+	$CollisionShape2D.set_deferred('disabled', true)
 	return
 
 func release() -> void:
 	is_grabbed = false
-	$CollisionShape2D.disabled = false
-	reparent(get_tree().root)
+	$CollisionShape2D.set_deferred('disabled', false)
+	call_deferred('reparent', get_tree().root)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:

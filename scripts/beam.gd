@@ -13,14 +13,14 @@ func _ready() -> void:
 
 func activate() -> void:
 	$".".visible = true
-	$Area2D.monitoring = true
+	$Area2D.set_deferred("monitoring", true)
 	$Area2D.monitorable = true
 	$Lifetime.wait_time = lifetime
 	$Lifetime.start()
 
 func deactivate() -> void:
 	$".".visible = false
-	$Area2D.monitoring = false
+	$Area2D.set_deferred("monitoring", false)
 	$Area2D.monitorable = false
 	$Lifetime.paused = false
 	$Lifetime.stop()
@@ -43,11 +43,11 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 
 func pause() -> void:
 	$Lifetime.paused = true
-	$Area2D.monitoring = false
+	$Area2D.set_deferred('monitoring', false)
 
 func resume() -> void:
 	$Lifetime.paused = false
-	$Area2D.monitoring = true
+	$Area2D.set_deferred('monitoring', true)
 
 func _on_lifetime_timeout() -> void:
 	emit_signal("lifetime_timout")
