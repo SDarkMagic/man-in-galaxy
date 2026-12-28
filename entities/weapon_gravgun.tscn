@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bgnvhi7cp2vli"]
+
+[ext_resource type="Script" uid="uid://dvst670ecv1n5" path="res://scripts/weapon_gravgun.gd" id="1_s5goa"]
+[ext_resource type="PackedScene" uid="uid://q3nvucbpi6e8" path="res://entities/beam_gravity.tscn" id="3_idfyv"]
+[ext_resource type="Texture2D" uid="uid://lo38iulkksuq" path="res://sprites/FloatingPlatform.png" id="3_y4sn1"]
+
+[node name="WeaponGravgun" type="Node2D" unique_id=1066664271]
+script = ExtResource("1_s5goa")
+ammo_per_attack = 0
+damage = 0
+projectile_scene = ExtResource("3_idfyv")
+weapon_type = 1
+
+[node name="FireOffset" type="Node2D" parent="." unique_id=695406703]
+position = Vector2(21.999994, 0)
+
+[node name="BeamGravity" parent="FireOffset" unique_id=1127072956 instance=ExtResource("3_idfyv")]
+
+[node name="GravGun" type="Sprite2D" parent="." unique_id=1460159413]
+scale = Vector2(0.051321167, 0.041666668)
+texture = ExtResource("3_y4sn1")
+
+[connection signal="body_entered" from="FireOffset/BeamGravity" to="." method="_on_body_entered_projectile_area"]
+[connection signal="lifetime_timout" from="FireOffset/BeamGravity" to="." method="_on_beam_fire_lifetime_timeout"]

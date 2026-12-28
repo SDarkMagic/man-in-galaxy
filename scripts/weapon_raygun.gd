@@ -25,6 +25,7 @@ func fire(direction: Vector2) -> void:
 		projectile.activate()
 	current_ammo -= ammo_per_attack
 	EventController.emit_signal("update_ammo_count", current_ammo)
+	emit_signal("attack_finished")
 
 
 # Called when the node enters the scene tree for the first time.

@@ -10,6 +10,7 @@ var projectile_collision_callback : Callable
 @onready var current_ammo : int = max_ammo
 
 signal attack(direction: Vector2)
+signal attack_finished() # Connected to by the player to determine when we can do other things
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

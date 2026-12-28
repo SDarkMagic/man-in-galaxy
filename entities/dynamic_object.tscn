@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cbobqepnhujyf"]
+
+[ext_resource type="Script" uid="uid://dlxob8vinjpgj" path="res://scripts/dynamic_object.gd" id="1_hr7ox"]
+[ext_resource type="Texture2D" uid="uid://dejgptlc0tcqh" path="res://sprites/icon.svg" id="2_rjlxn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rjlxn"]
+size = Vector2(250, 250)
+
+[node name="DynamicObject" type="AnimatableBody2D" unique_id=676387636]
+collision_layer = 32
+collision_mask = 39
+script = ExtResource("1_hr7ox")
+metadata/_custom_type_script = "uid://dlxob8vinjpgj"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1140339162]
+shape = SubResource("RectangleShape2D_rjlxn")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1920701666]
+position = Vector2(9.536743e-07, -3.5762787e-07)
+scale = Vector2(1.953125, 1.9531249)
+texture = ExtResource("2_rjlxn")

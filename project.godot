@@ -421,6 +421,28 @@ shoot={
 "script": null
 )]
 }
+swap_weapon={
+"deadzone": 0.2,
+"events": [Object(InputEventMouseButton,
+"resource_local_to_scene": false,
+"resource_name": "",
+"device": -1,
+"window_id": 0,
+"alt_pressed": false,
+"shift_pressed": false,
+"ctrl_pressed": false,
+"meta_pressed": false,
+"button_mask": 2,
+"position": Vector2(142, 14),
+"global_position": Vector2(151, 62),
+"factor": 1.0,
+"button_index": 2,
+"canceled": false,
+"pressed": true,
+"double_click": false,
+"script": null
+)]
+}
 
 [input_devices]
 
@@ -438,3 +460,4 @@ locale/translations=PackedStringArray("res://txt/main.en.translation")
 2d_physics/layer_4="Hazard"
 2d_physics/layer_5="Pickup"
 2d_physics/layer_6="World"
+2d_physics/layer_7="DynamicObjects"

@@ -79,7 +79,7 @@ func use_attack():
 func shoot_gun():
 	context_action_active = true
 	current_weapon._attack(look_direction)
-	context_action_active = false
+	#context_action_active = false
 	
 func jump():
 	var jump_height = (_jump_height * GameManager.DEFAULT_GRAVITY) / get_gravity().y
@@ -96,10 +96,16 @@ func handle_input(delta: float):
 		velocity.x = 0
 		return
 		
-	if Input.is_action_just_pressed("attack"):
-		use_attack()
+	# Debug weapon swap handling. Remove later when actually system is implemented
+	if Input.is_action_just_pressed("swap_weapon"):
+		if current_weapon.weapon_type == GlobalConstants.GunModes.RAYGUN:
+			swap_weapons(GlobalConstants.GunModes.GRAV_GUN)
+		else:
+			swap_weapons(GlobalConstants.GunModes.RAYGUN)
 		
-	if Input.is_action_just_pressed("shoot"):
+	if Input.is_action_just_pressed("attack"):
+		use_attack()	
+	elif Input.is_action_just_pressed("shoot"):
 		shoot_gun()
 	
 	# Handle jump.
@@ -252,6 +258,8 @@ func swap_weapons(target_weapon: GlobalConstants.GunModes) -> void:
 		else:
 			weapon.visible = false # Force hide regardless of what the weapon is because it's cheaper than checking every single one's visibility first
 		
+func _on_weapon_attack_finished() -> void:
+	context_action_active = false
 
 func _on_invuln_timer_timeout() -> void:
 	is_invuln = false

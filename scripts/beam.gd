@@ -22,12 +22,17 @@ func deactivate() -> void:
 	$".".visible = false
 	$Area2D.monitoring = false
 	$Area2D.monitorable = false
-	queue_free()
+	$Lifetime.paused = false
+	$Lifetime.stop()
+	#queue_free()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
-	
+
+func is_lifetime_paused() -> bool:
+	return $Lifetime.paused
+
 func _on_area_2d_body_entered(body: Node2D) -> void:
 	if body is Player && team == GlobalConstants.Team.ENEMY:
 		EventController.emit_signal("damage_player", damage) # This can just call a function on the body if we know it's of type player, although that doesn't handle the UI update inherently
@@ -36,6 +41,13 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 	else:
 		return # Return early here to avoid removing projectiles that enter a body but don't match any of our conditions
 
+func pause() -> void:
+	$Lifetime.paused = true
+	$Area2D.monitoring = false
+
+func resume() -> void:
+	$Lifetime.paused = false
+	$Area2D.monitoring = true
 
 func _on_lifetime_timeout() -> void:
 	emit_signal("lifetime_timout")

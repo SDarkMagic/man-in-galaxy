@@ -7,6 +7,7 @@
 [ext_resource type="Shape2D" uid="uid://dnsmterj6rn3h" path="res://collision/player_crouch.tres" id="4_qsoyl"]
 [ext_resource type="PackedScene" uid="uid://bewcduv5v63k2" path="res://entities/weapon_raygun.tscn" id="6_qsoyl"]
 [ext_resource type="PackedScene" uid="uid://blc1w8ddg7ukp" path="res://entities/weapon_flamethrower.tscn" id="7_6nm46"]
+[ext_resource type="PackedScene" uid="uid://bgnvhi7cp2vli" path="res://entities/weapon_gravgun.tscn" id="8_i623q"]
 
 [sub_resource type="Animation" id="Animation_rfe5m"]
 length = 0.001
@@ -797,6 +798,11 @@ is_unlocked = true
 
 [node name="WeaponFlamethrower" parent="Weapons" unique_id=1273090241 instance=ExtResource("7_6nm46")]
 
+[node name="WeaponGravgun" parent="Weapons" unique_id=407969967 instance=ExtResource("8_i623q")]
+
 [connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]
 [connection signal="body_entered" from="Hitbox" to="." method="_on_hitbox_body_entered"]
 [connection signal="timeout" from="InvulnTimer" to="." method="_on_invuln_timer_timeout"]
+[connection signal="attack_finished" from="Weapons/WeaponRaygun" to="." method="_on_weapon_attack_finished"]
+[connection signal="attack_finished" from="Weapons/WeaponFlamethrower" to="." method="_on_weapon_attack_finished"]
+[connection signal="attack_finished" from="Weapons/WeaponGravgun" to="." method="_on_weapon_attack_finished"]
